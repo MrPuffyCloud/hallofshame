@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T03:30+00:00",
+ "updated": "2026-12-17T03:33+00:00",
  "sources": [
   {
    "name": "FTC",
@@ -9,37 +9,109 @@
   {
    "name": "DOJ",
    "ok": true,
-   "count": 0
+   "count": 0,
+   "seen": 50,
+   "dropped": {
+    "old": 0,
+    "nokw": 38,
+    "noco": 12
+   },
+   "sample": [
+    "1797508800 | Former U.S. Navy Sailor Convicted for Failure to Register as Sex Offender",
+    "1797422400 | Columbia Man Sentenced to Federal Prison for Possessing a Firearm During a Drug Traffickin",
+    "1797422400 | Four Madison Individuals Charged with Narcotics Trafficking",
+    "1797422400 | Justice Department Sues the City of Houston for Refusing to Notify Federal Immigration Enf"
+   ]
   },
   {
    "name": "SEC",
    "ok": true,
-   "count": 0
+   "count": 0,
+   "seen": 25,
+   "dropped": {
+    "old": 0,
+    "nokw": 14,
+    "noco": 11
+   },
+   "sample": [
+    "Wed, 16 Dec 2026 09:30:24 -0500 | SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations D",
+    "Tue, 15 Dec 2026 13:00:14 -0500 | SEC Hosts Examinations Summit With CFTC, FINRA and NFA",
+    "Mon, 14 Dec 2026 11:45:00 -0500 | SEC Approves 2027 PCAOB Budget and Accounting Support Fee",
+    "Fri, 11 Dec 2026 14:00:00 -0500 | SEC Proposes Amendments to Reduce Burdens and Streamline Reporting of Securities Loans, Sh"
+   ]
   },
   {
    "name": "US Labor Dept",
    "ok": true,
-   "count": 0
+   "count": 0,
+   "seen": 10,
+   "dropped": {
+    "old": 0,
+    "nokw": 7,
+    "noco": 3
+   },
+   "sample": [
+    "Wed, 16 Dec 26 12:00:00 +0000 | US Department of Labor, White House Super Intelligence Force launch SI Workforce Hub",
+    "Tue, 15 Dec 26 12:00:00 +0000 | US Department of Labor launches workforce development pilot tool to provide personalized c",
+    "Mon, 14 Dec 26 12:00:00 +0000 | US Department of Labor announces availability of $65M in grants to help community colleges",
+    "Fri, 11 Dec 26 12:00:00 +0000 | US Department of Labor takes action following antisemitic event at Job Corps Center"
+   ]
   },
   {
    "name": "NLRB",
    "ok": true,
-   "count": 0
+   "count": 0,
+   "seen": 10,
+   "dropped": {
+    "old": 0,
+    "nokw": 5,
+    "noco": 5
+   },
+   "sample": [
+    "Mon, 23 Nov 2026 19:31:32 +0000 | Stephanie Cahn Named Regional Director of Region 21-(Downtown) Los Angeles and San Diego, ",
+    "Fri, 13 Nov 2026 12:26:22 +0000 | Nathan M. Seidman Named Regional Director for Region 20—San Francisco, CA, and Honolulu, H",
+    "Fri, 06 Nov 2026 15:20:00 +0000 | Eric R. Schechter Named Regional Director for Region 22–Newark",
+    "Wed, 04 Nov 2026 20:40:14 +0000 | Jessica Foley Named Regional Director for Region 1-Boston and Hartford"
+   ]
   },
   {
    "name": "UK FCA",
    "ok": true,
-   "count": 0
+   "count": 0,
+   "seen": 20,
+   "dropped": {
+    "old": 20,
+    "nokw": 0,
+    "noco": 0
+   },
+   "sample": [
+    "Tuesday, December 15, 2026 - 14:33 | Medway Credit Union Limited enters administration",
+    "Tuesday, December 15, 2026 - 07:01 | FCA will not defend motor finance scheme legal challenges and sets out no scheme plans",
+    "Monday, December 14, 2026 - 09:34 | FCA makes investment costs clearer and simpler",
+    "Friday, December 11, 2026 - 16:10 | High Court freezes assets of Hunter Jones"
+   ]
   },
   {
    "name": "Competition Bureau Canada",
    "ok": true,
-   "count": 0
+   "count": 0,
+   "seen": 50,
+   "dropped": {
+    "old": 33,
+    "nokw": 15,
+    "noco": 2
+   },
+   "sample": [
+    "2026-12-15T08:27:01-05:00 | Competition Bureau makes recommendations to strengthen competition in financing for Canada",
+    "2026-12-08T13:07:41-05:00 | Competition Bureau warns Spring Financial about deceptive marketing concerns",
+    "2026-12-08T08:31:16-05:00 | Competition Bureau obtains court order in investigation of GFL's acquisition of SECURE",
+    "2026-12-04T11:32:16-05:00 | Competition Bureau joins G7 counterparts in discussion of competition in AI-related market"
+   ]
   },
   {
    "name": "WARN CA",
    "ok": false,
-   "error": "Command '['warn-scraper', 'ca', '--data-dir', '/tmp/tmpb0s_87uo']' returned non-zero exit status 1."
+   "error": "Command '['warn-scraper', 'ca', '--data-dir', '/tmp/tmpiqb94iup']' returned non-zero exit status 1."
   },
   {
    "name": "WARN WA",
@@ -54,7 +126,7 @@
   {
    "name": "WARN TX",
    "ok": false,
-   "error": "Command '['warn-scraper', 'tx', '--data-dir', '/tmp/tmpb0s_87uo']' returned non-zero exit status 1."
+   "error": "Command '['warn-scraper', 'tx', '--data-dir', '/tmp/tmpiqb94iup']' returned non-zero exit status 1."
   },
   {
    "name": "WARN NJ",
