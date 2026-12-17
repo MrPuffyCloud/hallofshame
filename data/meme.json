@@ -1,14 +1,14 @@
 {
- "credit": "Premier Concrete Systems, Nov 2026",
- "src": "dol.gov",
- "url": "https://www.dol.gov/index.php/newsroom/releases/whd/whd20261118",
- "note": "Settlement, no admission of wrongdoing",
+ "credit": "Boeing, Dec 2026",
+ "src": "WARN notice · WA",
+ "url": "https://github.com/biglocalnews/warn-scraper",
+ "note": "",
  "template": "memo",
- "l1": "The careers page",
- "p1": "“Our people are our greatest asset.”",
- "l2": "The labour department",
- "p2": "“That asset is owed over $2M.”",
- "alt": "Premier Concrete Systems: our people are our greatest asset; they are owed over $2M",
- "key": "Premier Concrete Systems|2026-11-16|Owes more than $2M to 323 construction workers",
- "date": "2026-12-16"
+ "l1": "The all-hands, slide 1",
+ "p1": "“We're one big family.”",
+ "l2": "The all-hands, slide 2",
+ "p2": "“835 of you are now estranged.”",
+ "alt": "Boeing: we're one big family; 835 of you are now estranged",
+ "key": "Boeing|2026-12-10|Files WARN notice for 835 layoffs in WA",
+ "date": "2026-12-17"
 }
