@@ -1,1 +1,215 @@
-{"updated": null, "sources": [], "items": []}
+{
+ "updated": "2026-12-17T03:30+00:00",
+ "sources": [
+  {
+   "name": "FTC",
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "name": "DOJ",
+   "ok": true,
+   "count": 0
+  },
+  {
+   "name": "SEC",
+   "ok": true,
+   "count": 0
+  },
+  {
+   "name": "US Labor Dept",
+   "ok": true,
+   "count": 0
+  },
+  {
+   "name": "NLRB",
+   "ok": true,
+   "count": 0
+  },
+  {
+   "name": "UK FCA",
+   "ok": true,
+   "count": 0
+  },
+  {
+   "name": "Competition Bureau Canada",
+   "ok": true,
+   "count": 0
+  },
+  {
+   "name": "WARN CA",
+   "ok": false,
+   "error": "Command '['warn-scraper', 'ca', '--data-dir', '/tmp/tmpb0s_87uo']' returned non-zero exit status 1."
+  },
+  {
+   "name": "WARN WA",
+   "ok": true,
+   "count": 10
+  },
+  {
+   "name": "WARN NY",
+   "ok": true,
+   "count": 2
+  },
+  {
+   "name": "WARN TX",
+   "ok": false,
+   "error": "Command '['warn-scraper', 'tx', '--data-dir', '/tmp/tmpb0s_87uo']' returned non-zero exit status 1."
+  },
+  {
+   "name": "WARN NJ",
+   "ok": true,
+   "count": 0
+  },
+  {
+   "name": "WARN IL",
+   "ok": true,
+   "count": 0
+  }
+ ],
+ "items": [
+  {
+   "d": "2026-12-10",
+   "co": "Boeing",
+   "cat": "layoffs",
+   "s": "disclosed",
+   "r": "US",
+   "agency": "WARN notice · WA",
+   "h": "Files WARN notice for 835 layoffs in WA",
+   "a": "835 jobs",
+   "n": 835,
+   "u": "https://github.com/biglocalnews/warn-scraper",
+   "auto": true
+  },
+  {
+   "d": "2026-12-07",
+   "co": "Blue Star Growers, Inc.",
+   "cat": "layoffs",
+   "s": "disclosed",
+   "r": "US",
+   "agency": "WARN notice · WA",
+   "h": "Files WARN notice for 148 layoffs in WA",
+   "a": "148 jobs",
+   "n": 148,
+   "u": "https://github.com/biglocalnews/warn-scraper",
+   "auto": true
+  },
+  {
+   "d": "2026-12-02",
+   "co": "Milgard Windows and Doors",
+   "cat": "layoffs",
+   "s": "disclosed",
+   "r": "US",
+   "agency": "WARN notice · WA",
+   "h": "Files WARN notice for 131 layoffs in WA",
+   "a": "131 jobs",
+   "n": 131,
+   "u": "https://github.com/biglocalnews/warn-scraper",
+   "auto": true
+  },
+  {
+   "d": "2026-11-27",
+   "co": "Fred Meyer",
+   "cat": "layoffs",
+   "s": "disclosed",
+   "r": "US",
+   "agency": "WARN notice · WA",
+   "h": "Files WARN notice for 113 layoffs in WA",
+   "a": "113 jobs",
+   "n": 113,
+   "u": "https://github.com/biglocalnews/warn-scraper",
+   "auto": true
+  },
+  {
+   "d": "2026-11-18",
+   "co": "WHC Payroll Company, dba The Westin Seattle",
+   "cat": "layoffs",
+   "s": "disclosed",
+   "r": "US",
+   "agency": "WARN notice · WA",
+   "h": "Files WARN notice for 423 layoffs in WA",
+   "a": "423 jobs",
+   "n": 423,
+   "u": "https://github.com/biglocalnews/warn-scraper",
+   "auto": true
+  },
+  {
+   "d": "2026-11-06",
+   "co": "Weil, Gotshal & Manges, LLP",
+   "cat": "layoffs",
+   "s": "disclosed",
+   "r": "US",
+   "agency": "WARN notice · NY",
+   "h": "Files WARN notice for 157 layoffs in NY",
+   "a": "157 jobs",
+   "n": 157,
+   "u": "https://github.com/biglocalnews/warn-scraper",
+   "auto": true
+  },
+  {
+   "d": "2026-10-30",
+   "co": "Alaska Airlines",
+   "cat": "layoffs",
+   "s": "disclosed",
+   "r": "US",
+   "agency": "WARN notice · WA",
+   "h": "Files WARN notice for 121 layoffs in WA",
+   "a": "121 jobs",
+   "n": 121,
+   "u": "https://github.com/biglocalnews/warn-scraper",
+   "auto": true
+  },
+  {
+   "d": "2026-10-29",
+   "co": "Comcast",
+   "cat": "layoffs",
+   "s": "disclosed",
+   "r": "US",
+   "agency": "WARN notice · WA",
+   "h": "Files WARN notice for 159 layoffs in WA",
+   "a": "159 jobs",
+   "n": 159,
+   "u": "https://github.com/biglocalnews/warn-scraper",
+   "auto": true
+  },
+  {
+   "d": "2026-10-28",
+   "co": "NIC Global Manufacturing Solutions",
+   "cat": "layoffs",
+   "s": "disclosed",
+   "r": "US",
+   "agency": "WARN notice · WA",
+   "h": "Files WARN notice for 103 layoffs in WA",
+   "a": "103 jobs",
+   "n": 103,
+   "u": "https://github.com/biglocalnews/warn-scraper",
+   "auto": true
+  },
+  {
+   "d": "2026-10-28",
+   "co": "Double M Orchards",
+   "cat": "layoffs",
+   "s": "disclosed",
+   "r": "US",
+   "agency": "WARN notice · WA",
+   "h": "Files WARN notice for 220 layoffs in WA",
+   "a": "220 jobs",
+   "n": 220,
+   "u": "https://github.com/biglocalnews/warn-scraper",
+   "auto": true
+  },
+  {
+   "d": "2026-10-23",
+   "co": "HMS Host",
+   "cat": "layoffs",
+   "s": "disclosed",
+   "r": "US",
+   "agency": "WARN notice · WA",
+   "h": "Files WARN notice for 135 layoffs in WA",
+   "a": "135 jobs",
+   "n": 135,
+   "u": "https://github.com/biglocalnews/warn-scraper",
+   "auto": true
+  }
+ ]
+}
