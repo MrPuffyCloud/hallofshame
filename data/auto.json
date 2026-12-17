@@ -1,1 +1,347 @@
-{"updated": null, "sources": [], "items": []}
+{
+ "updated": "2026-12-17T03:38+00:00",
+ "sources": [
+  {
+   "name": "FTC",
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "name": "DOJ",
+   "ok": true,
+   "count": 0,
+   "seen": 50,
+   "dropped": {
+    "old": 0,
+    "nokw": 38,
+    "noco": 12
+   },
+   "sample": [
+    "1797508800 | Former U.S. Navy Sailor Convicted for Failure to Register as Sex Offender",
+    "1797422400 | Columbia Man Sentenced to Federal Prison for Possessing a Firearm During a Drug Traffickin",
+    "1797422400 | Four Madison Individuals Charged with Narcotics Trafficking",
+    "1797422400 | Justice Department Sues the City of Houston for Refusing to Notify Federal Immigration Enf"
+   ]
+  },
+  {
+   "name": "SEC",
+   "ok": true,
+   "count": 4,
+   "seen": 25,
+   "dropped": {
+    "old": 0,
+    "nokw": 14,
+    "noco": 7
+   },
+   "sample": [
+    "Wed, 16 Dec 2026 09:30:24 -0500 | SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations D",
+    "Tue, 15 Dec 2026 13:00:14 -0500 | SEC Hosts Examinations Summit With CFTC, FINRA and NFA",
+    "Mon, 14 Dec 2026 11:45:00 -0500 | SEC Approves 2027 PCAOB Budget and Accounting Support Fee",
+    "Fri, 11 Dec 2026 14:00:00 -0500 | SEC Proposes Amendments to Reduce Burdens and Streamline Reporting of Securities Loans, Sh"
+   ]
+  },
+  {
+   "name": "US Labor Dept",
+   "ok": true,
+   "count": 0,
+   "seen": 10,
+   "dropped": {
+    "old": 0,
+    "nokw": 7,
+    "noco": 3
+   },
+   "sample": [
+    "Wed, 16 Dec 26 12:00:00 +0000 | US Department of Labor, White House Super Intelligence Force launch SI Workforce Hub",
+    "Tue, 15 Dec 26 12:00:00 +0000 | US Department of Labor launches workforce development pilot tool to provide personalized c",
+    "Mon, 14 Dec 26 12:00:00 +0000 | US Department of Labor announces availability of $65M in grants to help community colleges",
+    "Fri, 11 Dec 26 12:00:00 +0000 | US Department of Labor takes action following antisemitic event at Job Corps Center"
+   ]
+  },
+  {
+   "name": "NLRB",
+   "ok": true,
+   "count": 0,
+   "seen": 10,
+   "dropped": {
+    "old": 0,
+    "nokw": 9,
+    "noco": 1
+   },
+   "sample": [
+    "Mon, 23 Nov 2026 19:31:32 +0000 | Stephanie Cahn Named Regional Director of Region 21-(Downtown) Los Angeles and San Diego, ",
+    "Fri, 13 Nov 2026 12:26:22 +0000 | Nathan M. Seidman Named Regional Director for Region 20—San Francisco, CA, and Honolulu, H",
+    "Fri, 06 Nov 2026 15:20:00 +0000 | Eric R. Schechter Named Regional Director for Region 22–Newark",
+    "Wed, 04 Nov 2026 20:40:14 +0000 | Jessica Foley Named Regional Director for Region 1-Boston and Hartford"
+   ]
+  },
+  {
+   "name": "UK FCA",
+   "ok": true,
+   "count": 0,
+   "seen": 20,
+   "dropped": {
+    "old": 0,
+    "nokw": 15,
+    "noco": 5
+   },
+   "sample": [
+    "Tuesday, December 15, 2026 - 14:33 | Medway Credit Union Limited enters administration",
+    "Tuesday, December 15, 2026 - 07:01 | FCA will not defend motor finance scheme legal challenges and sets out no scheme plans",
+    "Monday, December 14, 2026 - 09:34 | FCA makes investment costs clearer and simpler",
+    "Friday, December 11, 2026 - 16:10 | High Court freezes assets of Hunter Jones"
+   ]
+  },
+  {
+   "name": "Competition Bureau Canada",
+   "ok": true,
+   "count": 1,
+   "seen": 50,
+   "dropped": {
+    "old": 33,
+    "nokw": 15,
+    "noco": 1
+   },
+   "sample": [
+    "2026-12-15T08:27:01-05:00 | Competition Bureau makes recommendations to strengthen competition in financing for Canada",
+    "2026-12-08T13:07:41-05:00 | Competition Bureau warns Spring Financial about deceptive marketing concerns",
+    "2026-12-08T08:31:16-05:00 | Competition Bureau obtains court order in investigation of GFL's acquisition of SECURE",
+    "2026-12-04T11:32:16-05:00 | Competition Bureau joins G7 counterparts in discussion of competition in AI-related market"
+   ]
+  },
+  {
+   "name": "WARN CA",
+   "ok": false,
+   "error": "Command '['warn-scraper', 'ca', '--data-dir', '/tmp/tmph54d8d2q']' returned non-zero exit status 1."
+  },
+  {
+   "name": "WARN WA",
+   "ok": true,
+   "count": 10
+  },
+  {
+   "name": "WARN NY",
+   "ok": true,
+   "count": 2
+  },
+  {
+   "name": "WARN TX",
+   "ok": false,
+   "error": "Command '['warn-scraper', 'tx', '--data-dir', '/tmp/tmph54d8d2q']' returned non-zero exit status 1."
+  },
+  {
+   "name": "WARN NJ",
+   "ok": true,
+   "count": 0
+  },
+  {
+   "name": "WARN IL",
+   "ok": true,
+   "count": 0
+  }
+ ],
+ "items": [
+  {
+   "d": "2026-12-16",
+   "co": "RTW",
+   "cat": "enforcement",
+   "s": "settlement",
+   "r": "US",
+   "agency": "SEC",
+   "h": "SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election",
+   "a": "",
+   "u": "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested",
+   "auto": true
+  },
+  {
+   "d": "2026-12-10",
+   "co": "Boeing",
+   "cat": "layoffs",
+   "s": "disclosed",
+   "r": "US",
+   "agency": "WARN notice · WA",
+   "h": "Files WARN notice for 835 layoffs in WA",
+   "a": "835 jobs",
+   "n": 835,
+   "u": "https://github.com/biglocalnews/warn-scraper",
+   "auto": true
+  },
+  {
+   "d": "2026-12-08",
+   "co": "Spring Financial",
+   "cat": "enforcement",
+   "s": "release",
+   "r": "Canada",
+   "agency": "Competition Bureau Canada",
+   "h": "Competition Bureau warns Spring Financial about deceptive marketing concerns",
+   "a": "",
+   "u": "https://www.canada.ca/en/competition-bureau/news/2026/12/competition-bureau-warns-spring-financial-about-deceptive-marketing-concerns.html",
+   "auto": true
+  },
+  {
+   "d": "2026-12-07",
+   "co": "Blue Star Growers, Inc.",
+   "cat": "layoffs",
+   "s": "disclosed",
+   "r": "US",
+   "agency": "WARN notice · WA",
+   "h": "Files WARN notice for 148 layoffs in WA",
+   "a": "148 jobs",
+   "n": 148,
+   "u": "https://github.com/biglocalnews/warn-scraper",
+   "auto": true
+  },
+  {
+   "d": "2026-12-04",
+   "co": "Nasdaq",
+   "cat": "enforcement",
+   "s": "settlement",
+   "r": "US",
+   "agency": "SEC",
+   "h": "SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications",
+   "a": "$8M",
+   "u": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
+   "auto": true
+  },
+  {
+   "d": "2026-12-04",
+   "co": "Freedom Holding Corp.",
+   "cat": "enforcement",
+   "s": "release",
+   "r": "US",
+   "agency": "SEC",
+   "h": "SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud",
+   "a": "",
+   "u": "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud",
+   "auto": true
+  },
+  {
+   "d": "2026-12-02",
+   "co": "Milgard Windows and Doors",
+   "cat": "layoffs",
+   "s": "disclosed",
+   "r": "US",
+   "agency": "WARN notice · WA",
+   "h": "Files WARN notice for 131 layoffs in WA",
+   "a": "131 jobs",
+   "n": 131,
+   "u": "https://github.com/biglocalnews/warn-scraper",
+   "auto": true
+  },
+  {
+   "d": "2026-11-27",
+   "co": "Fred Meyer",
+   "cat": "layoffs",
+   "s": "disclosed",
+   "r": "US",
+   "agency": "WARN notice · WA",
+   "h": "Files WARN notice for 113 layoffs in WA",
+   "a": "113 jobs",
+   "n": 113,
+   "u": "https://github.com/biglocalnews/warn-scraper",
+   "auto": true
+  },
+  {
+   "d": "2026-11-20",
+   "co": "Backward Hat Capital",
+   "cat": "enforcement",
+   "s": "release",
+   "r": "US",
+   "agency": "SEC",
+   "h": "SEC Charges Indianapolis-Based Backward Hat Capital and Its Co-Founders With $560 Million Dollar Offering Fraud and Obtains Emergency Relief",
+   "a": "$560M",
+   "u": "https://www.sec.gov/newsroom/press-releases/2026-116-sec-charges-indianapolis-based-backward-hat-capital-its-co-founders-560-million-dollar-offering",
+   "auto": true
+  },
+  {
+   "d": "2026-11-18",
+   "co": "WHC Payroll Company, dba The Westin Seattle",
+   "cat": "layoffs",
+   "s": "disclosed",
+   "r": "US",
+   "agency": "WARN notice · WA",
+   "h": "Files WARN notice for 423 layoffs in WA",
+   "a": "423 jobs",
+   "n": 423,
+   "u": "https://github.com/biglocalnews/warn-scraper",
+   "auto": true
+  },
+  {
+   "d": "2026-11-06",
+   "co": "Weil, Gotshal & Manges, LLP",
+   "cat": "layoffs",
+   "s": "disclosed",
+   "r": "US",
+   "agency": "WARN notice · NY",
+   "h": "Files WARN notice for 157 layoffs in NY",
+   "a": "157 jobs",
+   "n": 157,
+   "u": "https://github.com/biglocalnews/warn-scraper",
+   "auto": true
+  },
+  {
+   "d": "2026-10-30",
+   "co": "Alaska Airlines",
+   "cat": "layoffs",
+   "s": "disclosed",
+   "r": "US",
+   "agency": "WARN notice · WA",
+   "h": "Files WARN notice for 121 layoffs in WA",
+   "a": "121 jobs",
+   "n": 121,
+   "u": "https://github.com/biglocalnews/warn-scraper",
+   "auto": true
+  },
+  {
+   "d": "2026-10-29",
+   "co": "Comcast",
+   "cat": "layoffs",
+   "s": "disclosed",
+   "r": "US",
+   "agency": "WARN notice · WA",
+   "h": "Files WARN notice for 159 layoffs in WA",
+   "a": "159 jobs",
+   "n": 159,
+   "u": "https://github.com/biglocalnews/warn-scraper",
+   "auto": true
+  },
+  {
+   "d": "2026-10-28",
+   "co": "NIC Global Manufacturing Solutions",
+   "cat": "layoffs",
+   "s": "disclosed",
+   "r": "US",
+   "agency": "WARN notice · WA",
+   "h": "Files WARN notice for 103 layoffs in WA",
+   "a": "103 jobs",
+   "n": 103,
+   "u": "https://github.com/biglocalnews/warn-scraper",
+   "auto": true
+  },
+  {
+   "d": "2026-10-28",
+   "co": "Double M Orchards",
+   "cat": "layoffs",
+   "s": "disclosed",
+   "r": "US",
+   "agency": "WARN notice · WA",
+   "h": "Files WARN notice for 220 layoffs in WA",
+   "a": "220 jobs",
+   "n": 220,
+   "u": "https://github.com/biglocalnews/warn-scraper",
+   "auto": true
+  },
+  {
+   "d": "2026-10-23",
+   "co": "HMS Host",
+   "cat": "layoffs",
+   "s": "disclosed",
+   "r": "US",
+   "agency": "WARN notice · WA",
+   "h": "Files WARN notice for 135 layoffs in WA",
+   "a": "135 jobs",
+   "n": 135,
+   "u": "https://github.com/biglocalnews/warn-scraper",
+   "auto": true
+  }
+ ]
+}
