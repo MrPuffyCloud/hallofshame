@@ -39,7 +39,7 @@ CORP = re.compile(r"\b(inc|corp|corporation|company|co|llc|l\.l\.c|ltd|limited|p
                   r"insurance|securities|the [A-Z]\w+ Group)\b\.?", re.I)
 WHO = re.compile(r"^(?:the\s+)?(.{2,80}?)\s+(?:and\s+(?:its|related|affiliates?).{0,40}?\s+)?"
                  r"(?:agrees?|agreed|to pay|will pay|pays?|paid|settles?|settled|ordered|charged|fined|"
-                 r"admits?|pleads?|resolves?|must|owes?|reaches|enters)\b", re.I)
+                 r"admits?|pleads?|resolves?|must|owes?|reaches)\b", re.I)
 AMOUNT = re.compile(r"((?:US|C|CA|A)?\$|€|£)\s?(\d[\d,]*(?:\.\d+)?)\s*(million|billion|thousand|M\b|B\b|bn\b)?", re.I)
 
 
@@ -121,6 +121,10 @@ def who(title):
     name = m.group(1).strip(" ,.:;\"'")
     while DESCRIPTOR.match(name):
         name = DESCRIPTOR.sub("", name, count=1)
+    name = re.sub(r"^[A-Z][\w.]*(?:[ -][A-Z][\w.]*)?-[Bb]ased\s+", "", name)
+    name = re.split(r",?\s+(?:and|&)\s+(?:its\s+|their\s+)?(?:former\s+)?(?:CEO|CFO|COO|founders?|co-founders?|executives?|officers?|owners?|president|chairman|principals?|affiliates?|subsidiar\w+)\b", name, flags=re.I)[0].strip(" ,")
+    if re.search(r"(?i)\b(co-?founders?|ceo|cfo|executives?|individuals?|officers?|employees?|owners?|residents?|brothers?|defendants?)\b", name):
+        return ""
     # Only organisations: never a private individual.
     words = name.split()
     if len(words) > 9 or re.match(r"(?i)(former|ex-|man|woman|two|three|four|\d)", name):
@@ -166,7 +170,7 @@ def pull_regulators(report):
                     why["old"] += 1
                     continue
                 text = f"{title} {summ}"
-                if not KEEP.search(text):
+                if not KEEP.search(text) or re.search(r"(?i)enters administration|named regional|appoint|grants? available|launch(es)? ", title):
                     why["nokw"] += 1
                     continue
                 co = who(title)
