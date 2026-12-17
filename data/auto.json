@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T11:35+00:00",
+ "updated": "2026-12-17T18:21+00:00",
  "sources": [
   {
    "name": "FTC",
@@ -44,8 +44,8 @@
   },
   {
    "name": "WARN CA",
-   "ok": false,
-   "error": "Command '['warn-scraper', 'ca', '--data-dir', '/tmp/tmpi2gjw_ta']' returned non-zero exit status 1."
+   "ok": true,
+   "count": 42
   },
   {
    "name": "WARN WA",
@@ -60,7 +60,7 @@
   {
    "name": "WARN TX",
    "ok": false,
-   "error": "Command '['warn-scraper', 'tx', '--data-dir', '/tmp/tmpi2gjw_ta']' returned non-zero exit status 1."
+   "error": "expected string or bytes-like object, got 'list'"
   },
   {
    "name": "WARN NJ",
@@ -87,6 +87,19 @@
    "auto": true
   },
   {
+   "d": "2026-12-11",
+   "co": "Gap Inc.",
+   "cat": "layoffs",
+   "s": "disclosed",
+   "r": "US",
+   "agency": "WARN notice · CA",
+   "h": "Files WARN notice for 124 layoffs in CA",
+   "a": "124 jobs",
+   "n": 124,
+   "u": "https://github.com/biglocalnews/warn-scraper",
+   "auto": true
+  },
+  {
    "d": "2026-12-10",
    "co": "Boeing",
    "cat": "layoffs",
@@ -109,6 +122,32 @@
    "h": "Competition Bureau warns Spring Financial about deceptive marketing concerns",
    "a": "",
    "u": "https://www.canada.ca/en/competition-bureau/news/2026/12/competition-bureau-warns-spring-financial-about-deceptive-marketing-concerns.html",
+   "auto": true
+  },
+  {
+   "d": "2026-12-07",
+   "co": "HV Randall Foods, LLC",
+   "cat": "layoffs",
+   "s": "disclosed",
+   "r": "US",
+   "agency": "WARN notice · CA",
+   "h": "Files WARN notice for 166 layoffs in CA",
+   "a": "166 jobs",
+   "n": 166,
+   "u": "https://github.com/biglocalnews/warn-scraper",
+   "auto": true
+  },
+  {
+   "d": "2026-12-07",
+   "co": "Jobbers Meat Packing Co., (Randall Foods) LLC",
+   "cat": "layoffs",
+   "s": "disclosed",
+   "r": "US",
+   "agency": "WARN notice · CA",
+   "h": "Files WARN notice for 135 layoffs in CA",
+   "a": "135 jobs",
+   "n": 135,
+   "u": "https://github.com/biglocalnews/warn-scraper",
    "auto": true
   },
   {
@@ -149,6 +188,71 @@
    "auto": true
   },
   {
+   "d": "2026-12-04",
+   "co": "HV Randall Foods, LLC",
+   "cat": "layoffs",
+   "s": "disclosed",
+   "r": "US",
+   "agency": "WARN notice · CA",
+   "h": "Files WARN notice for 151 layoffs in CA",
+   "a": "151 jobs",
+   "n": 151,
+   "u": "https://github.com/biglocalnews/warn-scraper",
+   "auto": true
+  },
+  {
+   "d": "2026-12-04",
+   "co": "Wisk Aero LLC",
+   "cat": "layoffs",
+   "s": "disclosed",
+   "r": "US",
+   "agency": "WARN notice · CA",
+   "h": "Files WARN notice for 306 layoffs in CA",
+   "a": "306 jobs",
+   "n": 306,
+   "u": "https://github.com/biglocalnews/warn-scraper",
+   "auto": true
+  },
+  {
+   "d": "2026-12-03",
+   "co": "Broadcom Inc.",
+   "cat": "layoffs",
+   "s": "disclosed",
+   "r": "US",
+   "agency": "WARN notice · CA",
+   "h": "Files WARN notice for 122 layoffs in CA",
+   "a": "122 jobs",
+   "n": 122,
+   "u": "https://github.com/biglocalnews/warn-scraper",
+   "auto": true
+  },
+  {
+   "d": "2026-12-02",
+   "co": "Chapala Berry Farms, Inc.",
+   "cat": "layoffs",
+   "s": "disclosed",
+   "r": "US",
+   "agency": "WARN notice · CA",
+   "h": "Files WARN notice for 228 layoffs in CA",
+   "a": "228 jobs",
+   "n": 228,
+   "u": "https://github.com/biglocalnews/warn-scraper",
+   "auto": true
+  },
+  {
+   "d": "2026-12-02",
+   "co": "Eclipse Advantage, LLC",
+   "cat": "layoffs",
+   "s": "disclosed",
+   "r": "US",
+   "agency": "WARN notice · CA",
+   "h": "Files WARN notice for 110 layoffs in CA",
+   "a": "110 jobs",
+   "n": 110,
+   "u": "https://github.com/biglocalnews/warn-scraper",
+   "auto": true
+  },
+  {
    "d": "2026-12-02",
    "co": "Milgard Windows and Doors",
    "cat": "layoffs",
@@ -158,6 +262,58 @@
    "h": "Files WARN notice for 131 layoffs in WA",
    "a": "131 jobs",
    "n": 131,
+   "u": "https://github.com/biglocalnews/warn-scraper",
+   "auto": true
+  },
+  {
+   "d": "2026-12-01",
+   "co": "Federal Express Corporation",
+   "cat": "layoffs",
+   "s": "disclosed",
+   "r": "US",
+   "agency": "WARN notice · CA",
+   "h": "Files WARN notice for 126 layoffs in CA",
+   "a": "126 jobs",
+   "n": 126,
+   "u": "https://github.com/biglocalnews/warn-scraper",
+   "auto": true
+  },
+  {
+   "d": "2026-12-01",
+   "co": "Federal Express Corporation - Rowland Heights",
+   "cat": "layoffs",
+   "s": "disclosed",
+   "r": "US",
+   "agency": "WARN notice · CA",
+   "h": "Files WARN notice for 142 layoffs in CA",
+   "a": "142 jobs",
+   "n": 142,
+   "u": "https://github.com/biglocalnews/warn-scraper",
+   "auto": true
+  },
+  {
+   "d": "2026-12-01",
+   "co": "Federal Express Corporation - Santa Fe",
+   "cat": "layoffs",
+   "s": "disclosed",
+   "r": "US",
+   "agency": "WARN notice · CA",
+   "h": "Files WARN notice for 106 layoffs in CA",
+   "a": "106 jobs",
+   "n": 106,
+   "u": "https://github.com/biglocalnews/warn-scraper",
+   "auto": true
+  },
+  {
+   "d": "2026-12-01",
+   "co": "WCP West Coast Glass LLC",
+   "cat": "layoffs",
+   "s": "disclosed",
+   "r": "US",
+   "agency": "WARN notice · CA",
+   "h": "Files WARN notice for 101 layoffs in CA",
+   "a": "101 jobs",
+   "n": 101,
    "u": "https://github.com/biglocalnews/warn-scraper",
    "auto": true
   },
@@ -175,6 +331,45 @@
    "auto": true
   },
   {
+   "d": "2026-11-25",
+   "co": "Morgan Truck Body, LLC",
+   "cat": "layoffs",
+   "s": "disclosed",
+   "r": "US",
+   "agency": "WARN notice · CA",
+   "h": "Files WARN notice for 116 layoffs in CA",
+   "a": "116 jobs",
+   "n": 116,
+   "u": "https://github.com/biglocalnews/warn-scraper",
+   "auto": true
+  },
+  {
+   "d": "2026-11-23",
+   "co": "CANUS Services LLC",
+   "cat": "layoffs",
+   "s": "disclosed",
+   "r": "US",
+   "agency": "WARN notice · CA",
+   "h": "Files WARN notice for 326 layoffs in CA",
+   "a": "326 jobs",
+   "n": 326,
+   "u": "https://github.com/biglocalnews/warn-scraper",
+   "auto": true
+  },
+  {
+   "d": "2026-11-23",
+   "co": "CALINC Services, Inc.",
+   "cat": "layoffs",
+   "s": "disclosed",
+   "r": "US",
+   "agency": "WARN notice · CA",
+   "h": "Files WARN notice for 137 layoffs in CA",
+   "a": "137 jobs",
+   "n": 137,
+   "u": "https://github.com/biglocalnews/warn-scraper",
+   "auto": true
+  },
+  {
    "d": "2026-11-20",
    "co": "Backward Hat Capital",
    "cat": "enforcement",
@@ -184,6 +379,45 @@
    "h": "SEC Charges Indianapolis-Based Backward Hat Capital and Its Co-Founders With $560 Million Dollar Offering Fraud and Obtains Emergency Relief",
    "a": "$560M",
    "u": "https://www.sec.gov/newsroom/press-releases/2026-116-sec-charges-indianapolis-based-backward-hat-capital-its-co-founders-560-million-dollar-offering",
+   "auto": true
+  },
+  {
+   "d": "2026-11-20",
+   "co": "Straub Distributing Company",
+   "cat": "layoffs",
+   "s": "disclosed",
+   "r": "US",
+   "agency": "WARN notice · CA",
+   "h": "Files WARN notice for 329 layoffs in CA",
+   "a": "329 jobs",
+   "n": 329,
+   "u": "https://github.com/biglocalnews/warn-scraper",
+   "auto": true
+  },
+  {
+   "d": "2026-11-20",
+   "co": "Gate Gourmet, Inc.",
+   "cat": "layoffs",
+   "s": "disclosed",
+   "r": "US",
+   "agency": "WARN notice · CA",
+   "h": "Files WARN notice for 114 layoffs in CA",
+   "a": "114 jobs",
+   "n": 114,
+   "u": "https://github.com/biglocalnews/warn-scraper",
+   "auto": true
+  },
+  {
+   "d": "2026-11-19",
+   "co": "Cisco Systems, Inc.",
+   "cat": "layoffs",
+   "s": "disclosed",
+   "r": "US",
+   "agency": "WARN notice · CA",
+   "h": "Files WARN notice for 121 layoffs in CA",
+   "a": "121 jobs",
+   "n": 121,
+   "u": "https://github.com/biglocalnews/warn-scraper",
    "auto": true
   },
   {
@@ -200,6 +434,58 @@
    "auto": true
   },
   {
+   "d": "2026-11-17",
+   "co": "Dole Packaged Foods LLC",
+   "cat": "layoffs",
+   "s": "disclosed",
+   "r": "US",
+   "agency": "WARN notice · CA",
+   "h": "Files WARN notice for 404 layoffs in CA",
+   "a": "404 jobs",
+   "n": 404,
+   "u": "https://github.com/biglocalnews/warn-scraper",
+   "auto": true
+  },
+  {
+   "d": "2026-11-17",
+   "co": "One Source Housekeeping Solution",
+   "cat": "layoffs",
+   "s": "disclosed",
+   "r": "US",
+   "agency": "WARN notice · CA",
+   "h": "Files WARN notice for 181 layoffs in CA",
+   "a": "181 jobs",
+   "n": 181,
+   "u": "https://github.com/biglocalnews/warn-scraper",
+   "auto": true
+  },
+  {
+   "d": "2026-11-13",
+   "co": "Qualcomm Incorporated",
+   "cat": "layoffs",
+   "s": "disclosed",
+   "r": "US",
+   "agency": "WARN notice · CA",
+   "h": "Files WARN notice for 442 layoffs in CA",
+   "a": "442 jobs",
+   "n": 442,
+   "u": "https://github.com/biglocalnews/warn-scraper",
+   "auto": true
+  },
+  {
+   "d": "2026-11-10",
+   "co": "Black Tie Event Services, Inc. dba StaffworkX",
+   "cat": "layoffs",
+   "s": "disclosed",
+   "r": "US",
+   "agency": "WARN notice · CA",
+   "h": "Files WARN notice for 128 layoffs in CA",
+   "a": "128 jobs",
+   "n": 128,
+   "u": "https://github.com/biglocalnews/warn-scraper",
+   "auto": true
+  },
+  {
    "d": "2026-11-06",
    "co": "Weil, Gotshal & Manges, LLP",
    "cat": "layoffs",
@@ -209,6 +495,84 @@
    "h": "Files WARN notice for 157 layoffs in NY",
    "a": "157 jobs",
    "n": 157,
+   "u": "https://github.com/biglocalnews/warn-scraper",
+   "auto": true
+  },
+  {
+   "d": "2026-11-05",
+   "co": "National Distribution Centers, LLC",
+   "cat": "layoffs",
+   "s": "disclosed",
+   "r": "US",
+   "agency": "WARN notice · CA",
+   "h": "Files WARN notice for 167 layoffs in CA",
+   "a": "167 jobs",
+   "n": 167,
+   "u": "https://github.com/biglocalnews/warn-scraper",
+   "auto": true
+  },
+  {
+   "d": "2026-11-02",
+   "co": "Danone USA PBC",
+   "cat": "layoffs",
+   "s": "disclosed",
+   "r": "US",
+   "agency": "WARN notice · CA",
+   "h": "Files WARN notice for 135 layoffs in CA",
+   "a": "135 jobs",
+   "n": 135,
+   "u": "https://github.com/biglocalnews/warn-scraper",
+   "auto": true
+  },
+  {
+   "d": "2026-11-02",
+   "co": "Community Tree Service, LLC",
+   "cat": "layoffs",
+   "s": "disclosed",
+   "r": "US",
+   "agency": "WARN notice · CA",
+   "h": "Files WARN notice for 163 layoffs in CA",
+   "a": "163 jobs",
+   "n": 163,
+   "u": "https://github.com/biglocalnews/warn-scraper",
+   "auto": true
+  },
+  {
+   "d": "2026-11-02",
+   "co": "Pacific Coast Grill Inc.",
+   "cat": "layoffs",
+   "s": "disclosed",
+   "r": "US",
+   "agency": "WARN notice · CA",
+   "h": "Files WARN notice for 119 layoffs in CA",
+   "a": "119 jobs",
+   "n": 119,
+   "u": "https://github.com/biglocalnews/warn-scraper",
+   "auto": true
+  },
+  {
+   "d": "2026-10-30",
+   "co": "iLEAD Lancaster",
+   "cat": "layoffs",
+   "s": "disclosed",
+   "r": "US",
+   "agency": "WARN notice · CA",
+   "h": "Files WARN notice for 119 layoffs in CA",
+   "a": "119 jobs",
+   "n": 119,
+   "u": "https://github.com/biglocalnews/warn-scraper",
+   "auto": true
+  },
+  {
+   "d": "2026-10-30",
+   "co": "AEG Management Oakland LLC",
+   "cat": "layoffs",
+   "s": "disclosed",
+   "r": "US",
+   "agency": "WARN notice · CA",
+   "h": "Files WARN notice for 1,605 layoffs in CA",
+   "a": "1,605 jobs",
+   "n": 1605,
    "u": "https://github.com/biglocalnews/warn-scraper",
    "auto": true
   },
@@ -227,6 +591,19 @@
   },
   {
    "d": "2026-10-29",
+   "co": "Eterna Management, LLC",
+   "cat": "layoffs",
+   "s": "disclosed",
+   "r": "US",
+   "agency": "WARN notice · CA",
+   "h": "Files WARN notice for 124 layoffs in CA",
+   "a": "124 jobs",
+   "n": 124,
+   "u": "https://github.com/biglocalnews/warn-scraper",
+   "auto": true
+  },
+  {
+   "d": "2026-10-29",
    "co": "Comcast",
    "cat": "layoffs",
    "s": "disclosed",
@@ -235,6 +612,45 @@
    "h": "Files WARN notice for 159 layoffs in WA",
    "a": "159 jobs",
    "n": 159,
+   "u": "https://github.com/biglocalnews/warn-scraper",
+   "auto": true
+  },
+  {
+   "d": "2026-10-28",
+   "co": "Levy",
+   "cat": "layoffs",
+   "s": "disclosed",
+   "r": "US",
+   "agency": "WARN notice · CA",
+   "h": "Files WARN notice for 181 layoffs in CA",
+   "a": "181 jobs",
+   "n": 181,
+   "u": "https://github.com/biglocalnews/warn-scraper",
+   "auto": true
+  },
+  {
+   "d": "2026-10-28",
+   "co": "Artiva Biotherapeutics, Inc.",
+   "cat": "layoffs",
+   "s": "disclosed",
+   "r": "US",
+   "agency": "WARN notice · CA",
+   "h": "Files WARN notice for 131 layoffs in CA",
+   "a": "131 jobs",
+   "n": 131,
+   "u": "https://github.com/biglocalnews/warn-scraper",
+   "auto": true
+  },
+  {
+   "d": "2026-10-28",
+   "co": "Ojai Valley Inn",
+   "cat": "layoffs",
+   "s": "disclosed",
+   "r": "US",
+   "agency": "WARN notice · CA",
+   "h": "Files WARN notice for 751 layoffs in CA",
+   "a": "751 jobs",
+   "n": 751,
    "u": "https://github.com/biglocalnews/warn-scraper",
    "auto": true
   },
@@ -265,6 +681,19 @@
    "auto": true
   },
   {
+   "d": "2026-10-27",
+   "co": "Walt Disney Parks & Resorts US, Inc.",
+   "cat": "layoffs",
+   "s": "disclosed",
+   "r": "US",
+   "agency": "WARN notice · CA",
+   "h": "Files WARN notice for 159 layoffs in CA",
+   "a": "159 jobs",
+   "n": 159,
+   "u": "https://github.com/biglocalnews/warn-scraper",
+   "auto": true
+  },
+  {
    "d": "2026-10-23",
    "co": "HMS Host",
    "cat": "layoffs",
@@ -274,6 +703,97 @@
    "h": "Files WARN notice for 135 layoffs in WA",
    "a": "135 jobs",
    "n": 135,
+   "u": "https://github.com/biglocalnews/warn-scraper",
+   "auto": true
+  },
+  {
+   "d": "2026-10-22",
+   "co": "Georg Fischer Signet LLC",
+   "cat": "layoffs",
+   "s": "disclosed",
+   "r": "US",
+   "agency": "WARN notice · CA",
+   "h": "Files WARN notice for 107 layoffs in CA",
+   "a": "107 jobs",
+   "n": 107,
+   "u": "https://github.com/biglocalnews/warn-scraper",
+   "auto": true
+  },
+  {
+   "d": "2026-10-22",
+   "co": "24Hr Homecare",
+   "cat": "layoffs",
+   "s": "disclosed",
+   "r": "US",
+   "agency": "WARN notice · CA",
+   "h": "Files WARN notice for 875 layoffs in CA",
+   "a": "875 jobs",
+   "n": 875,
+   "u": "https://github.com/biglocalnews/warn-scraper",
+   "auto": true
+  },
+  {
+   "d": "2026-10-21",
+   "co": "Dreyer's Grand Ice Cream",
+   "cat": "layoffs",
+   "s": "disclosed",
+   "r": "US",
+   "agency": "WARN notice · CA",
+   "h": "Files WARN notice for 715 layoffs in CA",
+   "a": "715 jobs",
+   "n": 715,
+   "u": "https://github.com/biglocalnews/warn-scraper",
+   "auto": true
+  },
+  {
+   "d": "2026-10-21",
+   "co": "eBay Inc.",
+   "cat": "layoffs",
+   "s": "disclosed",
+   "r": "US",
+   "agency": "WARN notice · CA",
+   "h": "Files WARN notice for 229 layoffs in CA",
+   "a": "229 jobs",
+   "n": 229,
+   "u": "https://github.com/biglocalnews/warn-scraper",
+   "auto": true
+  },
+  {
+   "d": "2026-10-20",
+   "co": "Dreyer's Grand Ice Cream",
+   "cat": "layoffs",
+   "s": "disclosed",
+   "r": "US",
+   "agency": "WARN notice · CA",
+   "h": "Files WARN notice for 380 layoffs in CA",
+   "a": "380 jobs",
+   "n": 380,
+   "u": "https://github.com/biglocalnews/warn-scraper",
+   "auto": true
+  },
+  {
+   "d": "2026-10-19",
+   "co": "Tree Service Unlimited Inc.",
+   "cat": "layoffs",
+   "s": "disclosed",
+   "r": "US",
+   "agency": "WARN notice · CA",
+   "h": "Files WARN notice for 137 layoffs in CA",
+   "a": "137 jobs",
+   "n": 137,
+   "u": "https://github.com/biglocalnews/warn-scraper",
+   "auto": true
+  },
+  {
+   "d": "2026-10-19",
+   "co": "Netflix, Inc.",
+   "cat": "layoffs",
+   "s": "disclosed",
+   "r": "US",
+   "agency": "WARN notice · CA",
+   "h": "Files WARN notice for 267 layoffs in CA",
+   "a": "267 jobs",
+   "n": 267,
    "u": "https://github.com/biglocalnews/warn-scraper",
    "auto": true
   }
