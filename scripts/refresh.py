@@ -12,7 +12,7 @@ from xml.etree import ElementTree as ET
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
-UA = "HallOfShameholders/1.0 (+https://github.com/MrPuffyCloud/hallofshame)"
+UA = "Mozilla/5.0 (compatible; HallOfShameholders/1.0; +https://github.com/MrPuffyCloud/hallofshame)"
 SITE = "https://mrpuffycloud.github.io/hallofshame/"
 KEEP_DAYS = 120
 
@@ -109,9 +109,14 @@ def who(title):
         return ""
     name = m.group(1).strip(" ,.:;\"'")
     # Only organisations: never a private individual.
-    if not CORP.search(name) or len(name.split()) > 9:
+    words = name.split()
+    if len(words) > 9 or re.match(r"(?i)(former|ex-|man|woman|two|three|four|\d)", name):
         return ""
-    return name
+    if CORP.search(name) or "&" in name:
+        return name
+    if len(words) == 1 and name[:1].isupper() and len(name) > 2:
+        return name  # a single brand name such as "Walgreens"
+    return ""
 
 
 def category(text):
@@ -141,7 +146,7 @@ def pull_regulators(report):
             for title, link, date, summ in items_from_feed(get(url), kind):
                 title, summ = clean(title), clean(summ)
                 d = parse_date(date)
-                if not title or not link or not d or d < cutoff or not link.startswith("http"):
+                if not title or not link or not d or d < cutoff or d > datetime.now(timezone.utc) + timedelta(days=1) or not link.startswith("http"):
                     continue
                 text = f"{title} {summ}"
                 if not KEEP.search(text):
@@ -163,6 +168,7 @@ def pull_warn(report):
     """WARN notices via the open-source warn-scraper package (Big Local News)."""
     out = []
     cutoff = datetime.now(timezone.utc) - timedelta(days=60)
+    now1 = datetime.now(timezone.utc) + timedelta(days=1)
     with tempfile.TemporaryDirectory() as tmp:
         for st in WARN_STATES:
             n = 0
@@ -175,10 +181,16 @@ def pull_warn(report):
                 if not rows:
                     raise ValueError("empty")
                 cols = list(rows[0].keys())
-                pick = lambda *keys: next((c for c in cols if any(k in c.lower() for k in keys)), None)
-                c_co = pick("company", "employer", "business", "organization")
-                c_n = pick("employees", "workers", "affected", "number", "layoff")
-                c_d = pick("notice date", "received", "notice", "date")
+                def pick(keys, avoid=()):
+                    for k in keys:
+                        for c in cols:
+                            lc = c.lower()
+                            if k in lc and not any(a in lc for a in avoid):
+                                return c
+                    return None
+                c_co = pick(("company", "employer", "business", "organization"), ("address", "city"))
+                c_n = pick(("employees affected", "number of employees", "affected", "employees", "workers", "number"), ("date", "type", "id"))
+                c_d = pick(("notice date", "received", "date of notice", "notice", "warn date"), ("effective", "layoff date", "closure"))
                 for r in rows:
                     d = parse_date((r.get(c_d) or "").strip())
                     try:
@@ -186,7 +198,7 @@ def pull_warn(report):
                     except ValueError:
                         cnt = 0
                     co = clean(r.get(c_co))
-                    if not d or d < cutoff or cnt < WARN_MIN or not co:
+                    if not d or d < cutoff or d > now1 or cnt < WARN_MIN or cnt > 50000 or not co:
                         continue
                     out.append({"d": d.date().isoformat(), "co": co.title() if co.isupper() else co, "cat": "layoffs",
                                 "s": "disclosed", "r": "US", "agency": f"WARN notice · {st.upper()}",
@@ -232,7 +244,7 @@ def main():
     cutoff = (datetime.now(timezone.utc) - timedelta(days=KEEP_DAYS)).date().isoformat()
     for it in sorted(fresh + old.get("items", []), key=lambda c: c["d"], reverse=True):
         key = it["u"] + "|" + it["co"] + "|" + it["d"]
-        if key in seen or it["d"] < cutoff:
+        if key in seen or it["d"] < cutoff or it["d"] > datetime.now(timezone.utc).date().isoformat() or (it.get("n") or 0) > 50000:
             continue
         seen.add(key)
         items.append(it)
