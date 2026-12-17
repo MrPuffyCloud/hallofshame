@@ -181,7 +181,7 @@ def pull_regulators(report):
                             "r": region, "agency": name, "h": title, "a": money(text), "u": link,
                             "auto": True})
                 n += 1
-            report.append({"name": name, "ok": True, "count": n, "seen": seen, "dropped": why, "sample": sample})
+            report.append({"name": name, "ok": True, "count": n, "seen": seen})
         except Exception as e:  # keep going
             report.append({"name": name, "ok": False, "error": str(e)[:160]})
     return out

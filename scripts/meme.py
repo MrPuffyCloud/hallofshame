@@ -37,6 +37,8 @@ def build(c):
         a = "over " + a[:-1]
     if s == "cleared" or not a:
         return None
+    if c.get("auto") and cat != "layoffs" and s not in ("settlement", "ruling"):
+        return None  # an agency's charge is an allegation; its dollar figure is not a penalty
     seed = int(hashlib.md5((co + c["d"]).encode()).hexdigest(), 16)
     base = {"credit": f"{co}, {datetime.fromisoformat(c['d'][:10]).strftime('%b %Y') if len(c['d']) >= 10 else c['d']}",
             "src": c.get("agency") or (urlparse(c["u"]).hostname or "source").replace("www.", ""), "url": c["u"],
