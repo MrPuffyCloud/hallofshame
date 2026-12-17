@@ -1,0 +1,953 @@
+{
+ "asOf": "2026-12-16",
+ "stats": {
+  "cuts": 692510,
+  "cutsLabel": "US job cuts announced Jan–Nov 2026",
+  "ai": 142393,
+  "tech": 178450,
+  "nov": 75321,
+  "source": [
+   "Challenger, Gray & Christmas",
+   "https://www.ibtimes.com/us-job-cuts-ai-november-2026-3810542"
+  ]
+ },
+ "statOfWeek": {
+  "big": "6,623×",
+  "text": "Oracle's new co-CEO was paid 6,623 times its median worker, the year it cut 21,000 jobs.",
+  "file": "pay",
+  "source": [
+   "Calcalist",
+   "https://www.calcalistech.com/ctechnews/article/clab37g3t"
+  ]
+ },
+ "minis": [
+  {
+   "tag": "Coldest exit",
+   "big": "6 a.m.",
+   "text": "Oracle staff learned by email that day was their last.",
+   "file": "severance"
+  },
+  {
+   "tag": "Biggest fine",
+   "big": "€890M",
+   "text": "Google, under the EU's Digital Markets Act.",
+   "file": "cases",
+   "q": "Google"
+  },
+  {
+   "tag": "Severance gap",
+   "big": "8 vs 26",
+   "text": "Weeks of pay after 5 years: Oracle vs Meta.",
+   "file": "severance"
+  },
+  {
+   "tag": "Breach claim",
+   "big": "275M",
+   "text": "People attackers say they hit at Canvas. Unconfirmed.",
+   "file": "cases",
+   "q": "Canvas"
+  }
+ ],
+ "quote": {
+  "tag": "\"It wasn't AI.\" — Amazon",
+  "text": "Cut 16,000 jobs, said \"it's culture,\" then planned $200B in AI spending.",
+  "labels": [
+   "AI denied",
+   "Disclosed"
+  ],
+  "file": "ai"
+ },
+ "cuts": [
+  {
+   "co": "UPS",
+   "when": "2026 plan",
+   "n": 30000,
+   "attrition": false
+  },
+  {
+   "co": "Canada Post",
+   "when": "Restructuring",
+   "n": 30000,
+   "attrition": true
+  },
+  {
+   "co": "Oracle",
+   "when": "FY to May 31",
+   "n": 21000,
+   "attrition": false
+  },
+  {
+   "co": "Amazon",
+   "when": "January",
+   "n": 16000,
+   "attrition": false
+  },
+  {
+   "co": "Meta",
+   "when": "May 20",
+   "n": 8000,
+   "attrition": false
+  },
+  {
+   "co": "Heineken",
+   "when": "February",
+   "n": 6000,
+   "attrition": false
+  },
+  {
+   "co": "Microsoft",
+   "when": "July",
+   "n": 4800,
+   "attrition": false
+  },
+  {
+   "co": "Dow",
+   "when": "2026",
+   "n": 4500,
+   "attrition": false
+  },
+  {
+   "co": "Block",
+   "when": "February",
+   "n": 4000,
+   "attrition": false
+  }
+ ],
+ "reasons": [
+  {
+   "label": "Market or economic conditions",
+   "n": 25107,
+   "ai": false
+  },
+  {
+   "label": "Artificial intelligence",
+   "n": 20992,
+   "ai": true
+  },
+  {
+   "label": "Closing",
+   "n": 10074,
+   "ai": false
+  },
+  {
+   "label": "Restructuring",
+   "n": 8092,
+   "ai": false
+  },
+  {
+   "label": "Voluntary severance or buyouts",
+   "n": 6000,
+   "ai": false
+  }
+ ],
+ "pay": [
+  {
+   "co": "Oracle",
+   "pay": "$627.5M",
+   "who": "Co-CEO Clay Magouyrk, fiscal 2026; co-CEO Mike Sicilia $256.6M; chair Larry Ellison $131.0M",
+   "cut": "~21,000",
+   "cutn": "Net drop over fiscal 2026",
+   "mean": "Shares fell about 58% in the new co-CEOs' first year; severance and exit costs hit $1.84B",
+   "src": [
+    [
+     "Calcalist",
+     "https://www.calcalistech.com/ctechnews/article/clab37g3t"
+    ],
+    [
+     "FourWeekMBA",
+     "https://fourweekmba.com/ai-oracle-pay-vote-falls-to-64-support-from-82-a-year-ago/"
+    ]
+   ]
+  },
+  {
+   "co": "Microsoft",
+   "pay": "$90.6M",
+   "who": "Satya Nadella, fiscal 2026, down 6% from a record $96.5M",
+   "cut": "~4,800",
+   "cutn": "July 2026, many in Xbox",
+   "mean": "Fiscal 2026 revenue up 18% to $331.8B; operating profit $155.2B",
+   "src": [
+    [
+     "The Register",
+     "https://www.theregister.com/a/5305737"
+    ],
+    [
+     "FourWeekMBA",
+     "https://fourweekmba.com/ai-microsoft-ceo-nadellas-pay-falls-6-to-90-6-million/"
+    ]
+   ]
+  },
+  {
+   "co": "Meta",
+   "pay": "$25.1M",
+   "who": "Mark Zuckerberg, 2025; $1 salary, the rest mostly security, aircraft and an allowance",
+   "cut": "~8,000",
+   "cutn": "May 2026, about 10%",
+   "mean": "Bought back $0 of stock Jan–Sept 2026 (vs $26.2B in 2025) as AI capital spending took the cash",
+   "src": [
+    [
+     "Fortune",
+     "https://fortune.com/2026/04/28/meta-q1-executive-stock-options-zuckerberg-9-trillion-valuation-moonshot/?rand=8593"
+    ],
+    [
+     "FourWeekMBA",
+     "https://fourweekmba.com/ai-buybacks-hit-a-record-but-alphabet-and-meta-bought-back-0/"
+    ]
+   ]
+  },
+  {
+   "co": "UPS",
+   "pay": "~$22.9M",
+   "who": "Carol Tomé, 2025 (third-party estimate from the proxy)",
+   "cut": "30,000",
+   "cutn": "Planned for 2026, after ~48,000 in 2025",
+   "mean": "Pay down about 5% from 2024",
+   "src": [
+    [
+     "Quiver Quantitative",
+     "https://www.quiverquant.com/news/UNITED+PARCEL+SERVICE+INC+($UPS)+CEO+2025+Pay+Revealed"
+    ]
+   ]
+  },
+  {
+   "co": "Amazon",
+   "pay": "$2.1M",
+   "who": "Andy Jassy, 2025: $365K salary plus $1.7M security and travel; $43M more in stock vested that year",
+   "cut": "16,000",
+   "cutn": "January 2026, after 14,000 in October 2025",
+   "mean": "Plans about $200B in 2026 capital spending, up from about $131B",
+   "src": [
+    [
+     "TechSpot",
+     "https://www.techspot.com/news/112028-amazon-laid-off-30000-workers-while-ceo-andy.html"
+    ],
+    [
+     "Reuters via Yahoo",
+     "https://finance.yahoo.com/news/amazon-projects-200-billion-capital-210517509.html"
+    ]
+   ]
+  }
+ ],
+ "severance": [
+  {
+   "co": "Meta",
+   "weeks": 26,
+   "low": false
+  },
+  {
+   "co": "Block",
+   "weeks": 25,
+   "low": false
+  },
+  {
+   "co": "Amazon",
+   "weeks": 13,
+   "low": false
+  },
+  {
+   "co": "Oracle",
+   "weeks": 8,
+   "low": true
+  }
+ ],
+ "notices": [
+  {
+   "co": "Oracle · 31 March and 14 Sept",
+   "t": "A 6 a.m. email from \"Oracle Leadership\" told staff that day was their last; some lost system access before the notice arrived. US severance: four weeks plus one week per extra year, capped at 26.",
+   "w": "WARN filings found: 491 in Washington, 539 in Kansas City",
+   "src": [
+    [
+     "CIO",
+     "https://www.cio.com/article/4153113/oracle-cuts-up-to-30000-jobs-globally-putting-enterprise-support-and-roadmaps-at-risk.html"
+    ],
+    [
+     "IBTimes",
+     "https://www.ibtimes.co.uk/oracle-global-layoffs-30000-employees-ai-expansion-1789857"
+    ],
+    [
+     "The Register",
+     "https://www.theregister.com/2026/04/01/laidoff_oracle_workers/"
+    ]
+   ]
+  },
+  {
+   "co": "Block · 26 Feb, again 4 Nov",
+   "t": "February: 20 weeks' pay plus a week per year, equity vested to end of May, six months' health care, devices and $5,000. The cuts cost $450–500M. November round: at least seven weeks plus a week per year.",
+   "w": "Second round came a day after Block raised its profit forecast",
+   "src": [
+    [
+     "TechCrunch",
+     "https://techcrunch.com/?p=3097682"
+    ],
+    [
+     "Fast Company",
+     "https://www.fastcompany.com/91636771/w_32"
+    ],
+    [
+     "Samfiru Tumarkin",
+     "https://stlawyers.ca/?p=94480"
+    ]
+   ]
+  },
+  {
+   "co": "Meta · 20 May",
+   "t": "16 weeks' base pay plus two weeks per year of service, with health insurance for employees and dependents for 18 months. North American staff were told to work from home that day.",
+   "w": "Notices went out by email, starting in Singapore at 4 a.m.",
+   "src": [
+    [
+     "TechRepublic",
+     "https://www.techrepublic.com/fr/article/meta-layoffs-10-percent-workforce-2026/"
+    ],
+    [
+     "Yahoo / Quartz",
+     "https://finance.yahoo.com/sectors/technology/articles/meta-layoffs-2026-8-000-114209703.html"
+    ]
+   ]
+  },
+  {
+   "co": "Amazon · 28 January",
+   "t": "US staff got 90 days to find an internal role, then severance, outplacement and health benefits.",
+   "w": "California's workforce agency had no WARN notice on announcement day",
+   "src": [
+    [
+     "NBC",
+     "https://www.nbcnewyork.com/news/business/amazon-cuts-16000-jobs-latest-layoffs/6451179/"
+    ],
+    [
+     "AP via Star Tribune",
+     "https://www.startribune.com/amazon-cuts-16000-jobs-in-the-latest-round-of-layoffs/601572363"
+    ]
+   ]
+  }
+ ],
+ "ai": [
+  {
+   "co": "Block",
+   "k": "replace",
+   "said": "Dorsey said AI tools let a far smaller company do the work, and that the business was strong.",
+   "spend": "Cut 40% of staff; shares rose about 25% after hours.",
+   "check": "Gave little detail on which roles AI replaced; analysts questioned whether AI or cost was the driver.",
+   "src": [
+    [
+     "Bloomberg via Staffing Industry",
+     "https://www.staffingindustry.com/news/global-daily-news/jack-dorseys-block-slashes-nearly-half-its-staff-in-ai-bet"
+    ]
+   ]
+  },
+  {
+   "co": "Oracle",
+   "k": "fund",
+   "said": "Its annual filing names AI as a reason for the 21,000 drop.",
+   "spend": "Raised $43B in debt and $5B in equity for its AI buildout.",
+   "check": "An analyst put it this way: the money saved goes to AI infrastructure. That is reallocation, not automation.",
+   "src": [
+    [
+     "The Next Web",
+     "https://thenextweb.com/news/oracle-21000-layoffs-ai-data-centres"
+    ],
+    [
+     "AOL",
+     "https://www.aol.com/articles/oracle-reveals-laid-off-company-173135767.html"
+    ]
+   ]
+  },
+  {
+   "co": "Meta",
+   "k": "fund",
+   "said": "Cuts were described as offsetting other investments and flattening teams into AI pods.",
+   "spend": "2026 capital spending guided to $135–145B; 7,000 staff moved to AI work.",
+   "check": "Still paying top dollar for elite AI researchers while cutting elsewhere.",
+   "src": [
+    [
+     "Engadget",
+     "https://engadget.com/2178378/meta-reportedly-lays-off-8000-employees/"
+    ],
+    [
+     "The Next Web",
+     "https://thenextweb.com/news/meta-layoffs-8000-ai-restructuring-may-2026"
+    ]
+   ]
+  },
+  {
+   "co": "Pinterest",
+   "k": "fund",
+   "said": "Cut under 15% of staff to reallocate resources to AI-focused roles and products.",
+   "spend": "Hiring \"AI-proficient talent\" while shrinking.",
+   "check": "Shares fell about 10%; an analyst called the cuts more defensive than strategic.",
+   "src": [
+    [
+     "Reuters via Yahoo",
+     "https://finance.yahoo.com/news/pinterest-cuts-15-jobs-prioritize-125055915.html"
+    ],
+    [
+     "CBS News",
+     "https://www.cbsnews.com/amp/news/pinterest-layoffs-workforce-artificial-intelligence"
+    ]
+   ]
+  },
+  {
+   "co": "Amazon",
+   "k": "deny",
+   "said": "Jassy said the cuts weren't about finances or AI: \"It's culture.\" HR cited removing layers and bureaucracy.",
+   "spend": "About $200B planned capital spending in 2026, mostly for AI data centres.",
+   "check": "Jassy wrote in 2025 that AI would shrink the corporate workforce over the next few years.",
+   "src": [
+    [
+     "NBC Bay Area",
+     "https://www.nbcbayarea.com/news/business/amazon-cuts-16000-jobs-latest-layoffs/"
+    ],
+    [
+     "TechCrunch",
+     "https://techcrunch.com/2026/01/28/amazon-says-it-is-laying-off-16000-employees"
+    ]
+   ]
+  },
+  {
+   "co": "Microsoft",
+   "k": "none",
+   "said": "Framed as a reset of the Xbox gaming business.",
+   "spend": "Fiscal 2026 revenue up 18%.",
+   "check": "No AI reason given for this round.",
+   "src": [
+    [
+     "Fox 13 Seattle",
+     "https://www.fox13seattle.com/news/2026-layoffs-list-companies-cutting-jobs-year"
+    ]
+   ]
+  }
+ ],
+ "ledger": [
+  {
+   "big": "$825.4B",
+   "text": "S&P 500 buybacks in the first nine months of 2026, a record, even as Meta and Alphabet bought back nothing",
+   "src": "Birinyi via FourWeekMBA",
+   "url": "https://fourweekmba.com/ai-buybacks-hit-a-record-but-alphabet-and-meta-bought-back-0/"
+  },
+  {
+   "big": "€7.1B",
+   "text": "GDPR fines across Europe since 2018, €4.04B of it from Ireland's regulator",
+   "src": "DLA Piper, Jan 2026",
+   "url": "https://www.dlapiper.com/en/insights/publications/2026/01/dla-piper-gdpr-fines-and-data-breach-survey-january-2026"
+  },
+  {
+   "big": "$1.8B+",
+   "text": "False Claims Act settlements and judgments in the first half of 2026",
+   "src": "Gibson Dunn",
+   "url": "https://www.gibsondunn.com/wp-content/uploads/2026/07/false-claims-act-2026-mid-year-update.pdf"
+  },
+  {
+   "big": "£577M",
+   "text": "UK FCA fines this year, a six-year high driven by four large penalties",
+   "src": "RPC via Professional Adviser",
+   "url": "https://www.professionaladviser.com/news/4042306/fca-fines-hit"
+  },
+  {
+   "big": "471.2M",
+   "text": "US breach victim notices in H1 2026 alone, already more than all of 2025",
+   "src": "ITRC via UpGuard",
+   "url": "https://www.upguard.com/blog/biggest-data-breaches-in-us-history"
+  }
+ ],
+ "sectors": {
+  "Amazon": "Tech",
+  "Pinterest": "Tech",
+  "Block": "Finance & fintech",
+  "Heineken": "Consumer goods",
+  "Dow": "Industrial",
+  "UPS": "Logistics",
+  "Oracle": "Tech",
+  "Meta": "Tech",
+  "Intuit": "Tech",
+  "Cisco": "Tech",
+  "Microsoft": "Tech",
+  "Netflix": "Media & telecom",
+  "eBay": "Tech",
+  "Canva": "Tech",
+  "Procter & Gamble": "Consumer goods",
+  "Canada Post": "Logistics",
+  "Government of Canada": "Public sector",
+  "Stelco": "Industrial",
+  "Lightspeed Commerce": "Tech",
+  "Google": "Tech",
+  "Kaiser Permanente": "Health",
+  "Perfectus Aluminum": "Industrial",
+  "CVS": "Health",
+  "Express Scripts": "Health",
+  "StubHub": "Tech",
+  "Rogers Communications": "Media & telecom",
+  "Kalibrate": "Tech",
+  "John Wood Group": "Industrial",
+  "Instructure (Canvas)": "Tech",
+  "Arara": "Tech",
+  "DentaQuest": "Health",
+  "AssuranceAmerica": "Finance & fintech",
+  "McKesson": "Health",
+  "Starbucks": "Consumer goods",
+  "Premier Concrete Systems": "Industrial",
+  "The State Group Industrial": "Industrial"
+ },
+ "cases": [
+  {
+   "d": "2026-01-28",
+   "co": "Amazon",
+   "cat": "layoffs",
+   "r": "US",
+   "s": "disclosed",
+   "h": "Cuts about 16,000 corporate roles",
+   "p": "Second large round in three months, after roughly 14,000 cuts in October 2025.",
+   "a": "16,000 jobs",
+   "u": "https://techcrunch.com/2026/01/28/amazon-says-it-is-laying-off-16000-employees"
+  },
+  {
+   "d": "2026-01-27",
+   "co": "Pinterest",
+   "cat": "layoffs",
+   "r": "US",
+   "s": "disclosed",
+   "h": "Cuts under 15% of staff to reallocate money to AI",
+   "p": "Disclosed in an SEC filing; fewer than about 780 roles, plus office closures.",
+   "a": "<15% of staff",
+   "u": "https://finance.yahoo.com/news/pinterest-cuts-15-jobs-prioritize-125055915.html"
+  },
+  {
+   "d": "2026-02-26",
+   "co": "Block",
+   "cat": "layoffs",
+   "r": "US",
+   "s": "disclosed",
+   "h": "Cuts nearly half its workforce, citing AI",
+   "p": "More than 4,000 roles; headcount falls from about 10,000 to under 6,000. The CEO said the business was strong.",
+   "a": "4,000+ jobs",
+   "u": "https://finance.yahoo.com/news/blocks-ai-driven-staff-purge-174137388.html"
+  },
+  {
+   "d": "2026-11-04",
+   "co": "Block",
+   "cat": "layoffs",
+   "r": "US",
+   "s": "disclosed",
+   "h": "Second round of 2026 layoffs, a day after raising its forecast",
+   "p": "Size not disclosed; smaller severance than February.",
+   "a": "",
+   "u": "https://www.fastcompany.com/91636771/w_32"
+  },
+  {
+   "d": "2026-02",
+   "co": "Heineken",
+   "cat": "layoffs",
+   "r": "EU",
+   "s": "disclosed",
+   "h": "Plans up to 6,000 job cuts worldwide",
+   "p": "Nearly 7% of about 87,000 employees, as beer demand weakens.",
+   "a": "6,000 jobs",
+   "u": "https://www.fox6now.com/news/2026-layoffs-list-companies-cutting-jobs-year"
+  },
+  {
+   "d": "2026",
+   "co": "Dow",
+   "cat": "layoffs",
+   "r": "US",
+   "s": "disclosed",
+   "h": "Cuts 4,500 jobs, leaning on AI and automation",
+   "p": "",
+   "a": "4,500 jobs",
+   "u": "https://www.fox5atlanta.com/news/2026-layoffs-list-companies-cutting-jobs-year"
+  },
+  {
+   "d": "2026-01",
+   "co": "UPS",
+   "cat": "layoffs",
+   "r": "US",
+   "s": "disclosed",
+   "h": "Plans to shed 30,000 more jobs in 2026",
+   "p": "Follows about 48,000 cuts in 2025.",
+   "a": "30,000 jobs",
+   "u": "https://www.globest.com/amp/2026/02/02/record-profits-rising-layoffs-whats-really-driving-job-cuts/"
+  },
+  {
+   "d": "2026-03-31",
+   "co": "Oracle",
+   "cat": "layoffs",
+   "r": "Global",
+   "s": "disclosed",
+   "h": "Largest layoff in its history, by 6 a.m. email",
+   "p": "Its filing later confirmed headcount fell 13% to 141,000 by May 31, with $1.84B in severance and exit costs.",
+   "a": "21,000 jobs",
+   "u": "https://thenextweb.com/news/oracle-21000-layoffs-ai-data-centres"
+  },
+  {
+   "d": "2026-09-14",
+   "co": "Oracle",
+   "cat": "layoffs",
+   "r": "Global",
+   "s": "disclosed",
+   "h": "Another round of same-day termination emails",
+   "p": "Size undisclosed; restructuring budget raised to $2.8B.",
+   "a": "",
+   "u": "https://www.cio.com/article/4222306/oracle-forecasts-33-increase-in-restructuring-costs-as-new-round-of-layoffs-hits.html"
+  },
+  {
+   "d": "2026-05-20",
+   "co": "Meta",
+   "cat": "layoffs",
+   "r": "Global",
+   "s": "disclosed",
+   "h": "Lays off about 8,000 and closes 6,000 open roles",
+   "p": "Roughly 10% of staff, with another 7,000 reassigned to AI work.",
+   "a": "8,000 jobs",
+   "u": "https://www.opb.org/article/2026/04/23/meta-will-lay-off-10percent-of-its-staff/"
+  },
+  {
+   "d": "2026-05",
+   "co": "Intuit",
+   "cat": "layoffs",
+   "r": "US",
+   "s": "disclosed",
+   "h": "Plans to cut about 17% of full-time staff",
+   "p": "Disclosed in an SEC filing; no exact number given.",
+   "a": "~17% of staff",
+   "u": "https://www.channelinsider.com/channel-business/news-biggest-tech-layoffs-2026/"
+  },
+  {
+   "d": "2026-05",
+   "co": "Cisco",
+   "cat": "layoffs",
+   "r": "US",
+   "s": "disclosed",
+   "h": "Announces fewer than 4,000 job cuts",
+   "p": "Plus 182 more in California notices effective January 2027.",
+   "a": "<4,000 jobs",
+   "u": "https://www.channelinsider.com/channel-business/news-biggest-tech-layoffs-2026/"
+  },
+  {
+   "d": "2026-07",
+   "co": "Microsoft",
+   "cat": "layoffs",
+   "r": "Global",
+   "s": "disclosed",
+   "h": "Cuts about 4,800 jobs, many in Xbox",
+   "p": "About 2.1% of its global workforce.",
+   "a": "4,800 jobs",
+   "u": "https://www.fox5dc.com/news/2026-layoffs-list-companies-cutting-jobs-year"
+  },
+  {
+   "d": "2026-10",
+   "co": "Netflix",
+   "cat": "layoffs",
+   "r": "US",
+   "s": "disclosed",
+   "h": "Cuts about 1,000 jobs",
+   "p": "Roughly 6% of staff across product, technology, legal and HR.",
+   "a": "1,000 jobs",
+   "u": "https://www.fox7austin.com/news/2026-layoffs-list-companies-cutting-jobs-year"
+  },
+  {
+   "d": "2026",
+   "co": "eBay",
+   "cat": "layoffs",
+   "r": "US",
+   "s": "disclosed",
+   "h": "Second round of 2026 cuts, about 1,000 jobs",
+   "p": "About 9% of the workforce.",
+   "a": "1,000 jobs",
+   "u": "https://www.fox7austin.com/news/2026-layoffs-list-companies-cutting-jobs-year"
+  },
+  {
+   "d": "2026-11",
+   "co": "Canva",
+   "cat": "layoffs",
+   "r": "Asia-Pacific",
+   "s": "disclosed",
+   "h": "Restructuring affects 1,271 people",
+   "p": "Not all will leave; some were asked to change roles or relocate.",
+   "a": "1,271 affected",
+   "u": "https://www.channelinsider.com/channel-business/news-biggest-tech-layoffs-2026/"
+  },
+  {
+   "d": "2026-11",
+   "co": "Procter & Gamble",
+   "cat": "layoffs",
+   "r": "US",
+   "s": "disclosed",
+   "h": "Plans to cut 20–30% of its product-supply workforce by 2030",
+   "p": "Including contractors, as it automates its supply chain.",
+   "a": "20–30% of unit",
+   "u": "https://stockanalysis.com/news/us-job-cuts-november-2026/"
+  },
+  {
+   "d": "2026",
+   "co": "Canada Post",
+   "cat": "layoffs",
+   "r": "Canada",
+   "s": "disclosed",
+   "h": "Confirms 30,000 job cuts, mostly through attrition",
+   "p": "Follows a 2025 loss of more than $1.5B.",
+   "a": "30,000 jobs",
+   "u": "https://www.hcamag.com/ca/news/general/canada-post-confirms-its-slashing-30000-jobs/572741"
+  },
+  {
+   "d": "2026-01-22",
+   "co": "Government of Canada",
+   "cat": "layoffs",
+   "r": "Canada",
+   "s": "disclosed",
+   "h": "Federal job-cut notices go out across departments",
+   "p": "Part of a plan to eliminate 16,000 public service jobs by 2029.",
+   "a": "16,000 by 2029",
+   "u": "https://www.globalgovernmentforum.com/details-emerge-of-canadian-public-service-job-cuts-as-thousands-receive-layoff-notices/"
+  },
+  {
+   "d": "2026-10",
+   "co": "Stelco",
+   "cat": "layoffs",
+   "r": "Canada",
+   "s": "disclosed",
+   "h": "Issues layoff notices at its Hamilton steel plant",
+   "p": "Came as Canada lost 68,000 jobs in September.",
+   "a": "",
+   "u": "https://www.ctvnews.ca/politics/article/whats-my-future-steelworkers-face-new-reality-as-stelco-issues-layoff-notices/"
+  },
+  {
+   "d": "2026-11",
+   "co": "Lightspeed Commerce",
+   "cat": "layoffs",
+   "r": "Canada",
+   "s": "disclosed",
+   "h": "Cuts 250 roles in a company-wide restructuring",
+   "p": "",
+   "a": "250 jobs",
+   "u": "https://stlawyers.ca/blog-news/canada-layoffs-2026-what-they-mean-your-legal-rights/"
+  },
+  {
+   "d": "2026-07-23",
+   "co": "Google",
+   "cat": "enforcement",
+   "r": "EU",
+   "s": "ruling",
+   "h": "Fined €890M under the Digital Markets Act",
+   "p": "€460M for favouring its own services in Search and €430M for restricting app developers' steering on Google Play.",
+   "a": "€890M",
+   "u": "https://digital-markets-act.ec.europa.eu/commission-fines-google-eur890-million-breaches-digital-markets-act-2026-07-23_en"
+  },
+  {
+   "d": "2026-09-21",
+   "co": "Google",
+   "cat": "breach",
+   "r": "EU",
+   "s": "ruling",
+   "h": "Irish regulator fines Google €403M over location data",
+   "p": "GDPR decision on Web & App Activity, Location History and Location Accuracy, 2018 to 2020.",
+   "a": "€403M",
+   "u": "https://www.edpb.europa.eu/news/the-irish-data-protection-commission-fines-google-403-000-000-eur-following-inquiry-into_en"
+  },
+  {
+   "d": "2026-08",
+   "co": "Meta",
+   "cat": "enforcement",
+   "r": "US",
+   "s": "settlement",
+   "h": "Settles teen mental-health litigation with state attorneys general",
+   "p": "Agreement with 52 attorneys general provides for payments of up to about $18.59B; Meta took a $9.89B charge in Q3.",
+   "a": "Up to $18.59B",
+   "u": "https://seekingalpha.com/pr/20695263"
+  },
+  {
+   "d": "2026-01-14",
+   "co": "Kaiser Permanente",
+   "cat": "enforcement",
+   "r": "US",
+   "s": "settlement",
+   "h": "Pays $556M to settle Medicare Advantage fraud allegations",
+   "p": "Among the largest amounts an insurer has paid to resolve such claims.",
+   "a": "$556M",
+   "u": "https://news.bgov.com/white-collar-and-criminal-law/kaiser-settles-medicare-fraud-allegations-for-556-million"
+  },
+  {
+   "d": "2026",
+   "co": "Perfectus Aluminum",
+   "cat": "enforcement",
+   "r": "US",
+   "s": "settlement",
+   "h": "Pays $549.5M over evaded customs duties",
+   "p": "The largest customs-duty False Claims Act resolution on record.",
+   "a": "$549.5M",
+   "u": "https://www.justice.gov/opa/pr/perfectus-aluminum-inc-and-related-companies-agree-pay-5495m-settle-false-claims-act"
+  },
+  {
+   "d": "2026-09",
+   "co": "CVS",
+   "cat": "enforcement",
+   "r": "US",
+   "s": "settlement",
+   "h": "Agrees to pay $189M to resolve False Claims Act claims",
+   "p": "Settlement with the Justice Department and HHS inspector general.",
+   "a": "$189M",
+   "u": "https://www.justice.gov/opa/media/1465566/dl"
+  },
+  {
+   "d": "2026-02-04",
+   "co": "Express Scripts",
+   "cat": "enforcement",
+   "r": "US",
+   "s": "settlement",
+   "h": "Settles FTC insulin-rebate case",
+   "p": "Expected to cut patients' out-of-pocket costs by up to $7B over 10 years.",
+   "a": "",
+   "u": "https://www.ftc.gov/bureaus/bureau-competition"
+  },
+  {
+   "d": "2026-04",
+   "co": "StubHub",
+   "cat": "enforcement",
+   "r": "US",
+   "s": "settlement",
+   "h": "Pays $10M over junk-fee charges",
+   "p": "Settles FTC allegations under the Rule on Unfair or Deceptive Fees.",
+   "a": "$10M",
+   "u": "https://search.ftc.gov/legal-library/browse/cases-proceedings?page=5"
+  },
+  {
+   "d": "2026-10-28",
+   "co": "Rogers Communications",
+   "cat": "enforcement",
+   "r": "Canada",
+   "s": "ruling",
+   "h": "Ordered to pay C$15M over misleading 'Infinite' plan ads",
+   "p": "Competition Tribunal ruling; Rogers says it stands behind its advertising.",
+   "a": "C$15M",
+   "u": "https://www.ibtimes.co.uk/rogers-pay-fine-misleading-unlimited-wireless-ads-1829067"
+  },
+  {
+   "d": "2026-09-24",
+   "co": "Kalibrate",
+   "cat": "enforcement",
+   "r": "Canada",
+   "s": "settlement",
+   "h": "Consent agreement over gas-station pricing data",
+   "p": "Must stop sharing competitively sensitive retailer data.",
+   "a": "",
+   "u": "https://www.canada.ca/en/competition-bureau/news/2026/09/competition-bureau-secures-agreement-with-kalibrate-to-protect-competition-in-the-retail-gas-industry.html"
+  },
+  {
+   "d": "2026",
+   "co": "John Wood Group",
+   "cat": "enforcement",
+   "r": "UK",
+   "s": "ruling",
+   "h": "FCA fines it £12.99M for misleading financial statements",
+   "p": "The largest UK FCA fine of the first half of 2026.",
+   "a": "£12.99M",
+   "u": "https://www.skillcast.com/blog/highest-fca-fines-2026"
+  },
+  {
+   "d": "2026-05-01",
+   "co": "Instructure (Canvas)",
+   "cat": "breach",
+   "r": "Global",
+   "s": "claimed",
+   "h": "Canvas breach; attackers claim 275M people across 9,000 schools",
+   "p": "Instructure confirmed data was taken but not the claimed scale, and later reached a deal with the attackers.",
+   "a": "275M claimed",
+   "u": "https://bleepingcomputer.com/news/security/instructure-confirms-data-breach-shinyhunters-claims-attack"
+  },
+  {
+   "d": "2026-10-29",
+   "co": "Arara",
+   "cat": "breach",
+   "r": "Asia-Pacific",
+   "s": "disclosed",
+   "h": "Largest confirmed 2026 breach: 81.3M email addresses",
+   "p": "Japanese email delivery service; a count of addresses, not people.",
+   "a": "81.3M addresses",
+   "u": "https://www.stingrai.io/blog/biggest-data-breaches-2026"
+  },
+  {
+   "d": "2026-08",
+   "co": "DentaQuest",
+   "cat": "breach",
+   "r": "US",
+   "s": "disclosed",
+   "h": "Breach affects 15M people, 2026's largest US health breach",
+   "p": "Exposed Social Security numbers and dental or vision health information.",
+   "a": "15M people",
+   "u": "https://www.techrepublic.com/article/news-dentaquest-data-breach-15-million/"
+  },
+  {
+   "d": "2026-07",
+   "co": "AssuranceAmerica",
+   "cat": "breach",
+   "r": "US",
+   "s": "disclosed",
+   "h": "Hackers stole data of 6.9M people, including licence numbers",
+   "p": "The largest known theft of US driver's licence data this year.",
+   "a": "6.9M people",
+   "u": "https://guard.io/blog/biggest-data-breaches-2026"
+  },
+  {
+   "d": "2026-08-28",
+   "co": "McKesson",
+   "cat": "breach",
+   "r": "US",
+   "s": "claimed",
+   "h": "Discloses incident; attackers claim 284M patient records",
+   "p": "McKesson has confirmed neither the record count nor a reported $55.2M demand.",
+   "a": "284M claimed",
+   "u": "https://www.pkware.com/blog/monthly-breach-report-september-2020-edition"
+  },
+  {
+   "d": "2026-09-04",
+   "co": "Starbucks",
+   "cat": "labour",
+   "r": "US",
+   "s": "ruling",
+   "h": "Appeals court upholds most NLRB findings from Buffalo",
+   "p": "The Fifth Circuit enforced most unfair labour practice holdings and a bargaining order at one store.",
+   "a": "",
+   "u": "https://news.bgov.com/daily-labor-report/starbucks-cant-escape-lions-share-of-nlrb-buffalo-decision"
+  },
+  {
+   "d": "2026-06-05",
+   "co": "Starbucks",
+   "cat": "labour",
+   "r": "US",
+   "s": "ruling",
+   "h": "NLRB finds it changed dress-code enforcement without bargaining",
+   "p": "A second same-day decision found it illegally questioned individual workers.",
+   "a": "",
+   "u": "https://news.bgov.com/in-house-counsel/nlrb-finds-starbucks-violated-labor-law-in-pair-of-new-opinions"
+  },
+  {
+   "d": "2026-08-05",
+   "co": "Starbucks",
+   "cat": "labour",
+   "r": "US",
+   "s": "cleared",
+   "h": "Wins shift-borrowing threat case at the NLRB",
+   "p": "A divided board overturned a judge's finding that a manager's comment was an unlawful threat.",
+   "a": "",
+   "u": "https://news.bloomberglaw.com/daily-labor-report/starbucks-wins-shift-borrowing-threat-case-at-us-labor-board"
+  },
+  {
+   "d": "2026-11-16",
+   "co": "Premier Concrete Systems",
+   "cat": "labour",
+   "r": "US",
+   "s": "settlement",
+   "h": "Owes more than $2M to 323 construction workers",
+   "p": "Consent judgment over cash straight-time pay with no overtime premium.",
+   "a": "$2M+",
+   "u": "https://www.dol.gov/index.php/newsroom/releases/whd/whd20261118"
+  },
+  {
+   "d": "2026-06-23",
+   "co": "The State Group Industrial",
+   "cat": "labour",
+   "r": "US",
+   "s": "settlement",
+   "h": "Pays $1.73M back wages to 1,666 workers at Ford's EV campus",
+   "p": "Left incentive bonuses out of overtime calculations.",
+   "a": "$1.73M",
+   "u": "https://www.dol.gov/newsroom/releases/whd/whd20260623"
+  }
+ ]
+}

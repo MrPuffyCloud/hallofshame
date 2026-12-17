@@ -1,0 +1,41 @@
+name: Refresh the Hall
+
+on:
+  schedule:
+    # Every 2 hours on even Eastern hours (odd UTC hours in winter).
+    - cron: "0 1-23/2 * * *"
+  workflow_dispatch:
+    inputs:
+      force_meme:
+        description: "Make a new meme now"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install WARN scraper (optional)
+        run: pip install warn-scraper || echo "warn-scraper unavailable; skipping WARN notices"
+      - name: Pull sources and make the meme
+        run: python scripts/refresh.py ${{ inputs.force_meme && '--force-meme' || '' }}
+      - name: Commit changes
+        run: |
+          git config user.name "hall-bot"
+          git config user.email "hall-bot@users.noreply.github.com"
+          git add data feed.xml
+          git diff --cached --quiet && echo "No changes" && exit 0
+          git commit -m "Refresh data $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push
