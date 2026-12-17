@@ -141,24 +141,30 @@ def pull_regulators(report):
     out = []
     cutoff = datetime.now(timezone.utc) - timedelta(days=KEEP_DAYS)
     for name, url, region, kind in SOURCES:
-        n = 0
+        n, seen, sample, why = 0, 0, [], {"old": 0, "nokw": 0, "noco": 0}
         try:
             for title, link, date, summ in items_from_feed(get(url), kind):
                 title, summ = clean(title), clean(summ)
                 d = parse_date(date)
+                seen += 1
+                if len(sample) < 4:
+                    sample.append(f"{date} | {title[:90]}")
                 if not title or not link or not d or d < cutoff or d > datetime.now(timezone.utc) + timedelta(days=1) or not link.startswith("http"):
+                    why["old"] += 1
                     continue
                 text = f"{title} {summ}"
                 if not KEEP.search(text):
+                    why["nokw"] += 1
                     continue
                 co = who(title)
                 if not co:
+                    why["noco"] += 1
                     continue
                 out.append({"d": d.date().isoformat(), "co": co, "cat": category(text), "s": status(text),
                             "r": region, "agency": name, "h": title, "a": money(text), "u": link,
                             "auto": True})
                 n += 1
-            report.append({"name": name, "ok": True, "count": n})
+            report.append({"name": name, "ok": True, "count": n, "seen": seen, "dropped": why, "sample": sample})
         except Exception as e:  # keep going
             report.append({"name": name, "ok": False, "error": str(e)[:160]})
     return out
