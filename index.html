@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Hall of Shame-holders</title>
+<meta name="claude:search" content="The Hall of Shame-holders is a dark investigative-newsroom dashboard tracking 2026 layoffs alongside executive pay, severance and WARN notices, AI claims, regulatory fines, data breaches and labour rulings. Readers compare CEO pay with job cuts, browse company rap sheets ranked by a repeat-offender score, follow a month-by-month timeline, nominate companies to follow and filter sourced case files. It looks like a case-file desk: charcoal ground, paper-white serif headlines and red stamp labels. Also called a layoff tracker, corporate misconduct tracker or accountability dashboard.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;600;800&family=Newsreader:opsz,wght@6..72,500;6..72,700&family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#141516;--panel:#1d1f21;--line:#33363a;--ink:#f1ede4;--dim:#a9a69e;--red:#ff4a3d;--manila:#d8bd84;--ok:#7fc8a9;--blue:#9fb4ff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Public Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Newsreader,Georgia,serif;font-weight:700;line-height:1.05;margin:0}
+h2{font-size:clamp(28px,3.2vw,38px)}
+a{color:var(--ink);text-decoration-color:var(--red);text-underline-offset:3px}
+.band{padding-block:clamp(28px,4vw,60px);padding-inline:max(5vw,16px)}
+.alt{background:var(--panel);border-block:1px solid var(--line)}
+.wrap{max-width:1240px;margin:0 auto}
+.dim{color:var(--dim)}.note{font-size:13px;color:var(--dim);margin-top:10px}.lead{max-width:70ch;margin:8px 0 0}
+.scroll{overflow-x:auto}
+button,select,input{font:inherit;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:6px;min-height:44px;padding:8px 14px;font-size:16px;cursor:pointer}
+button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.stamp{display:inline-block;border:2px solid currentColor;padding:1px 7px;font-weight:700;font-size:12px;border-radius:3px;transform:rotate(-2deg);white-space:nowrap}
+.s-ruling{color:var(--red)}.s-settlement{color:var(--manila)}.s-disclosed{color:var(--ink)}.s-claimed{color:var(--blue)}.s-cleared{color:var(--ok)}
+.star{min-height:44px;min-width:44px;padding:0 10px;background:none;border:1px solid var(--line);color:var(--dim);font-size:20px;line-height:1}
+.star[aria-pressed=true]{color:var(--manila);border-color:var(--manila)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.mast .top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;align-items:baseline;padding-bottom:18px;border-bottom:3px double var(--line);margin-bottom:28px}
+.mast .name{font-family:Newsreader,Georgia,serif;font-size:24px;font-weight:700}.mast .name .tag{display:block;font-family:"Public Sans",sans-serif;font-style:italic;font-weight:400;font-size:14px;color:var(--manila)}
+.lede{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.lede h1{font-size:clamp(34px,4.6vw,52px)}
+.lede p{font-size:17px;max-width:62ch}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:24px}
+.figs div{background:var(--bg);padding:14px 16px}
+.figs b{display:block;font-family:Newsreader,Georgia,serif;font-size:clamp(28px,3.4vw,40px);line-height:1}
+.figs b.r{color:var(--red)}
+.figs span{font-size:14px;color:var(--dim)}
+.cuts h2{font-size:20px;margin-bottom:4px}
+.bar{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:10px;align-items:center;margin:9px 0}
+.bar .lab{font-weight:600;font-size:15px;line-height:1.2}
+.bar .lab small{display:block;font-weight:400;color:var(--dim);font-size:13px}
+.bar .trk{position:relative;height:30px}
+.bar .fill{height:100%;background:var(--ink);display:flex;align-items:center;justify-content:flex-end;padding-right:8px;color:var(--bg);font-weight:700;font-size:14px;white-space:nowrap}
+.bar .fill.att{background:repeating-linear-gradient(135deg,var(--ink) 0 6px,#bdb9b0 6px 12px)}
+.bar .fill.out{padding:0}
+.bar .fill.out i{font-style:normal;color:var(--ink);position:absolute;left:calc(var(--w) + 8px)}
+@media(max-width:820px){.lede{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="band mast">
+ <div class="wrap">
+  <div class="top"><span class="name">The Hall of Shame-holders <span class="tag">Honouring outstanding achievement in shareholder value</span></span><span class="dim">Snapshot as of 16 December 2026 · every entry links to its source</span></div>
+  <div class="lede">
+   <div>
+    <h1>Companies announced nearly 700,000 US job cuts in 2026 as many of the companies cutting kept growing and spending</h1>
+    <p>The Hall tracks the cuts and the record around them: what the executives were paid, how people were let go, whether AI really explains it, and the fines, breaches and labour rulings on file. Each case says plainly whether it is a ruling, a settlement, a company disclosure or an unverified claim.</p>
+    <div class="figs">
+     <div><b>692,510</b><span>US job cuts announced Jan–Nov, 41% below the same months of 2025</span></div>
+     <div><b class="r">142,393</b><span>of those cuts cited AI, about 21%</span></div>
+     <div><b>178,450</b><span>tech-sector cuts, the most of any industry (26%)</span></div>
+     <div><b>75,321</b><span>cuts announced in November, the most for that month since 2022</span></div>
+    </div>
+    <p class="note">US figures: Challenger, Gray &amp; Christmas monthly reports, via <a href="https://www.ibtimes.com/us-job-cuts-ai-november-2026-3810542">IBTimes</a>, <a href="https://www.4cornerresources.com/job-market-news/challenger-november-job-cuts-75321-2026/">4 Corner Resources</a> and <a href="https://news3lv.com/news/nation-world/november-job-cuts-increase-71-highest-since-2022-report-ai-unemployment-rate-rrt">TNND</a>. Announcements are plans, not completed layoffs.</p>
+   </div>
+   <div class="cuts">
+    <h2>The biggest 2026 headcount cuts</h2>
+    <p class="dim" style="margin:0 0 6px;font-size:14px">Jobs eliminated or planned, by company. Striped bars are mostly through attrition, not layoffs.</p>
+    <div id="cutbars"></div>
+    <p class="note">Oracle's figure is its net headcount drop over the fiscal year ending 31 May 2026, per its annual filing. UPS and Canada Post are full-year plans.</p>
+   </div>
+  </div>
+ </div>
+</header>
+
+
+<style>
+.meme .g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.meme .frame{width:100%;max-width:540px;aspect-ratio:540/675;position:relative;overflow:hidden;border-radius:10px;box-shadow:0 12px 40px rgba(0,0,0,.5);justify-self:center}
+.meme .frame>div{position:absolute;top:0;left:0;transform-origin:0 0}
+.meme .frame>div[hidden]{display:none}
+.meme .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+@media(max-width:820px){.meme .g{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band alt meme" id="meme">
+ <div class="wrap g">
+  <div class="frame" id="memeframe">
+<div data-meme="0" hidden><div style="width:540px;height:675px;box-sizing:border-box;background:#ffffff;font-family:Inter,system-ui,sans-serif;color:#0d0f14;display:flex;flex-direction:column">
+ <div style="padding:26px 28px 14px;font-size:27px;line-height:1.3;font-weight:600">
+  <div>Nobody:</div>
+  <div style="margin-top:10px">Oracle at 6:02 a.m.:</div>
+ </div>
+ <div style="flex:1;margin:0 28px;border-radius:26px;background:#14213d;position:relative;overflow:hidden">
+  <svg width="484" height="470" viewBox="0 0 484 470" style="position:absolute;inset:0" aria-hidden="true">
+   <defs><linearGradient id="dawn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14213d"/><stop offset="1" stop-color="#e76f51"/></linearGradient></defs>
+   <rect width="484" height="470" fill="url(#dawn)"/>
+   <circle cx="380" cy="420" r="70" fill="#f4a261" opacity=".7"/>
+   <circle cx="30" cy="110" r="2" fill="#fff"/><circle cx="455" cy="130" r="1.5" fill="#fff"/><circle cx="420" cy="70" r="2" fill="#fff"/><circle cx="300" cy="30" r="1.5" fill="#fff"/>
+  </svg>
+  <div style="position:relative;text-align:center;color:#fff;padding-top:26px">
+   <div style="font-size:16px;font-weight:600;opacity:.85">Wednesday, March 31</div>
+   <div style="font-size:84px;font-weight:300;line-height:1;margin-top:4px">6:02</div>
+  </div>
+  <div style="position:relative;margin:22px 16px 0;background:rgba(255,255,255,.88);border-radius:18px;padding:14px 16px;color:#0d0f14">
+   <div style="display:flex;justify-content:space-between;font-size:13px;color:#4a505c"><b style="color:#0d0f14">Mail</b><span>now</span></div>
+   <div style="font-weight:800;font-size:16px;margin-top:6px">Oracle Leadership</div>
+   <div style="font-weight:600;font-size:15px">Exciting news about your future!</div>
+   <div style="font-size:15px;color:#2e333d;margin-top:2px">Today is your last day. Your laptop already knows. We're so excited for your next chapter…</div>
+  </div>
+  <div style="position:relative;margin:10px 16px 0;background:rgba(255,255,255,.72);border-radius:18px;padding:12px 16px;color:#0d0f14">
+   <div style="display:flex;justify-content:space-between;font-size:13px;color:#4a505c"><b style="color:#0d0f14">Alarm</b><span>6:30 a.m.</span></div>
+   <div style="font-size:15px;margin-top:4px">Get ready for work</div>
+  </div>
+ </div>
+ <div style="display:flex;justify-content:space-between;font-size:12px;color:#4a505c;padding:12px 28px 16px"><span><b style="color:#0d0f14">HALL OF SHAME-HOLDERS</b></span><span>Parody · real 6 a.m. emails, CIO</span></div>
+</div></div>
+<div data-meme="1" hidden><div style="width:540px;height:675px;box-sizing:border-box;background:#0d0f14;font-family:Inter,system-ui,sans-serif;display:flex;flex-direction:column;gap:4px;padding:4px">
+ <div style="flex:1;background:#fff8e7;position:relative;overflow:hidden;display:flex;align-items:center;gap:14px;padding:0 22px">
+  <svg width="170" height="230" viewBox="0 0 170 230" aria-hidden="true" style="flex:none">
+   <rect x="20" y="205" width="130" height="14" rx="4" fill="#c9b48a"/>
+   <path d="M85 40 C50 40 40 70 42 95 C44 125 60 140 85 140 C110 140 126 125 128 95 C130 70 120 40 85 40 Z" fill="#f2c9a0"/>
+   <path d="M44 85 C44 55 60 38 85 38 C110 38 126 55 126 85 C116 70 100 62 85 62 C70 62 54 70 44 85 Z" fill="#4a3426"/>
+   <circle cx="68" cy="94" r="5" fill="#0d0f14"/><circle cx="102" cy="94" r="5" fill="#0d0f14"/>
+   <path d="M62 112 Q85 132 108 112" fill="none" stroke="#0d0f14" stroke-width="4" stroke-linecap="round"/>
+   <path d="M40 210 C40 165 60 150 85 150 C110 150 130 165 130 210 Z" fill="#2b5cff"/>
+   <path d="M130 172 l26 -30" stroke="#f2c9a0" stroke-width="12" stroke-linecap="round"/>
+   <path d="M150 140 l6 -22 l6 22" fill="#f2c9a0"/>
+  </svg>
+  <div>
+   <div style="font-size:13px;font-weight:800;color:#8a6d3b">THE MEMO, PARAGRAPH 1</div>
+   <div style="font-family:Anton,Impact,sans-serif;font-size:46px;line-height:1.02;color:#0d0f14;margin-top:6px">"OUR BUSINESS IS STRONG."</div>
+  </div>
+ </div>
+ <div style="flex:1;background:#ffe3e0;position:relative;overflow:hidden;display:flex;align-items:center;gap:14px;padding:0 22px">
+  <svg width="170" height="230" viewBox="0 0 170 230" aria-hidden="true" style="flex:none">
+   <rect x="20" y="205" width="130" height="14" rx="4" fill="#d9a49d"/>
+   <path d="M85 40 C50 40 40 70 42 95 C44 125 60 140 85 140 C110 140 126 125 128 95 C130 70 120 40 85 40 Z" fill="#f2c9a0"/>
+   <path d="M44 85 C44 55 60 38 85 38 C110 38 126 55 126 85 C116 70 100 62 85 62 C70 62 54 70 44 85 Z" fill="#4a3426"/>
+   <circle cx="68" cy="94" r="5" fill="#0d0f14"/><circle cx="102" cy="94" r="5" fill="#0d0f14"/>
+   <path d="M62 112 Q85 132 108 112" fill="none" stroke="#0d0f14" stroke-width="4" stroke-linecap="round"/>
+   <path d="M40 210 C40 165 60 150 85 150 C110 150 130 165 130 210 Z" fill="#2b5cff"/>
+   <path d="M130 172 l26 -30" stroke="#f2c9a0" stroke-width="12" stroke-linecap="round"/>
+   <path d="M150 140 l6 -22 l6 22" fill="#f2c9a0"/>
+   <g fill="#ff3b2f"><rect x="2" y="150" width="22" height="16" transform="rotate(-20 13 158)"/><rect x="146" y="60" width="22" height="16" transform="rotate(25 157 68)"/><rect x="10" y="40" width="22" height="16" transform="rotate(12 21 48)"/></g>
+   <path d="M118 70 q8 10 0 18" fill="none" stroke="#6ab7ff" stroke-width="4" stroke-linecap="round"/>
+  </svg>
+  <div>
+   <div style="font-size:13px;font-weight:800;color:#b3261e">THE MEMO, PARAGRAPH 2</div>
+   <div style="font-family:Anton,Impact,sans-serif;font-size:46px;line-height:1.02;color:#0d0f14;margin-top:6px">"SO 40% OF YOU ARE FIRED."</div>
+  </div>
+ </div>
+ <div style="background:#0d0f14;color:#fff;font-size:12px;display:flex;justify-content:space-between;padding:8px 14px 6px"><span><b style="color:#ffe08a">MEME OF THE DAY</b> · Block, Feb 2026</span><span>Parody of a real memo · Yahoo Finance</span></div>
+</div></div>
+<div data-meme="2" hidden><div style="width:540px;height:675px;box-sizing:border-box;background:#ffffff;font-family:Inter,system-ui,sans-serif;color:#0d0f14;padding:22px 22px 12px;display:flex;flex-direction:column">
+ <div style="font-family:Anton,Impact,sans-serif;font-size:42px;line-height:1;text-align:center">THE 2026 CEO STARTER PACK</div>
+ <div style="flex:1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(3,minmax(0,1fr));gap:10px;margin-top:16px">
+  <div style="border:2px solid #0d0f14;border-radius:10px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:8px">
+   <svg width="124" height="104" viewBox="0 0 92 78" aria-hidden="true"><path d="M8 40 Q46 -6 84 40 Q74 32 65 40 Q56 30 46 40 Q36 30 27 40 Q18 32 8 40 Z" fill="#f2b93b"/><g stroke="#6b4a10" stroke-width="1.5"><line x1="9" y1="40" x2="40" y2="62"/><line x1="46" y1="40" x2="46" y2="62"/><line x1="83" y1="40" x2="52" y2="62"/></g><rect x="34" y="60" width="24" height="16" rx="3" fill="#3b2614"/></svg>
+   <div style="font-size:15px;font-weight:800;text-align:center">Golden parachute (yours)</div>
+  </div>
+  <div style="border:2px solid #0d0f14;border-radius:10px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:8px">
+   <svg width="124" height="104" viewBox="0 0 92 78" aria-hidden="true"><path d="M24 22 h40 v40 a8 8 0 0 1 -8 8 h-24 a8 8 0 0 1 -8 -8 Z" fill="#f4f1ea" stroke="#0d0f14" stroke-width="2.5"/><path d="M64 32 h8 a8 8 0 0 1 0 16 h-8" fill="none" stroke="#0d0f14" stroke-width="2.5"/><path d="M36 14 q4 -6 0 -10 M48 14 q4 -6 0 -10" stroke="#8a8f99" stroke-width="2" fill="none"/><text x="44" y="50" text-anchor="middle" font-family="Anton, Impact, sans-serif" font-size="11" fill="#ff3b2f">IT'S</text><text x="44" y="62" text-anchor="middle" font-family="Anton, Impact, sans-serif" font-size="11" fill="#ff3b2f">CULTURE</text></svg>
+   <div style="font-size:15px;font-weight:800;text-align:center">"It's not AI, it's culture" mug</div>
+  </div>
+  <div style="border:2px solid #0d0f14;border-radius:10px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:8px">
+   <svg width="124" height="104" viewBox="0 0 92 78" aria-hidden="true"><rect x="14" y="8" width="64" height="66" rx="4" fill="#f4f1ea" stroke="#0d0f14" stroke-width="2.5"/><line x1="22" y1="22" x2="70" y2="22" stroke="#8a8f99" stroke-width="3"/><line x1="22" y1="32" x2="58" y2="32" stroke="#8a8f99" stroke-width="3"/><line x1="22" y1="42" x2="64" y2="42" stroke="#8a8f99" stroke-width="3"/><text x="46" y="64" text-anchor="middle" font-family="Anton, Impact, sans-serif" font-size="16" fill="#0d0f14">$200B</text></svg>
+   <div style="font-size:15px;font-weight:800;text-align:center">Data centre receipt</div>
+  </div>
+  <div style="border:2px solid #0d0f14;border-radius:10px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:8px">
+   <svg width="124" height="104" viewBox="0 0 92 78" aria-hidden="true"><circle cx="46" cy="42" r="28" fill="#fff" stroke="#0d0f14" stroke-width="3"/><line x1="46" y1="40" x2="46" y2="20" stroke="#0d0f14" stroke-width="3" stroke-linecap="round"/><line x1="46" y1="40" x2="46" y2="56" stroke="#ff3b2f" stroke-width="3" stroke-linecap="round"/><path d="M20 14 l-8 -6 M72 14 l8 -6" stroke="#0d0f14" stroke-width="3" stroke-linecap="round"/></svg>
+   <div style="font-size:15px;font-weight:800;text-align:center">Scheduled send: 6:00 a.m.</div>
+  </div>
+  <div style="border:2px solid #0d0f14;border-radius:10px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:8px">
+   <svg width="124" height="104" viewBox="0 0 92 78" aria-hidden="true"><rect x="8" y="20" width="76" height="40" rx="4" fill="#cfe8c4" stroke="#0d0f14" stroke-width="2.5"/><circle cx="46" cy="40" r="11" fill="none" stroke="#0d0f14" stroke-width="2"/><text x="46" y="45" text-anchor="middle" font-family="Anton, Impact, sans-serif" font-size="14" fill="#0d0f14">$1</text></svg>
+   <div style="font-size:15px;font-weight:800;text-align:center">$1 salary (+$25M "security")</div>
+  </div>
+  <div style="border:2px solid #0d0f14;border-radius:10px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:8px">
+   <svg width="124" height="104" viewBox="0 0 92 78" aria-hidden="true"><path d="M10 64 l18 -50 h36 l18 50 Z" fill="#ff9fb4" stroke="#0d0f14" stroke-width="2.5"/><text x="46" y="50" text-anchor="middle" font-family="Anton, Impact, sans-serif" font-size="13" fill="#0d0f14">WE'RE A</text><text x="46" y="62" text-anchor="middle" font-family="Anton, Impact, sans-serif" font-size="13" fill="#0d0f14">FAMILY</text></svg>
+   <div style="font-size:15px;font-weight:800;text-align:center">Family-sized pizza, 4 slices</div>
+  </div>
+ </div>
+ <div style="display:flex;justify-content:space-between;font-size:12px;color:#4a505c;padding-top:10px"><span><b style="color:#0d0f14">HALL OF SHAME-HOLDERS</b></span><span>Parody · facts: Amazon, Oracle, Meta</span></div>
+</div></div>
+  </div>
+  <div>
+   <h2>Meme of the day</h2>
+   <p class="lead dim">One fact from the record, served the way people actually share things. Each meme is a parody built on a real, sourced 2026 event, and it changes every day.</p>
+   <div class="btns"><button type="button" id="memeprev">Previous</button><button type="button" id="memenext">Next meme</button><button type="button" id="memecopy">Copy link</button></div>
+   <p class="note" id="memenote"></p>
+  </div>
+ </div>
+</section>
+<style>
+nav.sec{position:sticky;top:0;z-index:5;background:var(--bg);border-block:1px solid var(--line);padding-inline:max(5vw,16px)}
+nav.sec .scroll{display:flex;gap:4px;max-width:1240px;margin:0 auto;white-space:nowrap}
+nav.sec a{flex:none;display:inline-flex;align-items:center;min-height:44px;padding:0 12px;text-decoration:none;font-size:15px;color:var(--dim)}
+nav.sec a:hover{color:var(--ink)}
+@media(max-width:900px){nav.sec{position:static}}
+</style>
+<nav class="sec" aria-label="Sections"><div class="scroll">
+ <a href="#meme">Meme of the day</a><a href="#pay">Pay vs cuts</a><a href="#severance">Severance &amp; WARN</a><a href="#ai-claims">AI-washing index</a><a href="#rap-sheets">The Inductees</a><a href="#timeline">Timeline &amp; regions</a><a href="#case-files">Case files</a><a href="#watchlist">Nominees</a><a href="#enforcement">Totals</a>
+</div></nav>
+
+<style>
+.pay .g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(24px,4vw,56px);align-items:start;margin-top:22px}
+.ratio{background:var(--panel);border:1px solid var(--line);padding:20px}
+.ratio b{display:block;font-family:Newsreader,Georgia,serif;font-size:clamp(56px,8vw,96px);line-height:.95;color:var(--red)}
+.ratio .row{display:flex;align-items:flex-end;gap:2px;height:120px;margin:16px 0 8px}
+.ratio .row i{flex:1;background:var(--line);height:2px}
+.ratio .row i.big{background:var(--red);height:100%;flex:0 0 18px}
+.ptab{width:100%;border-collapse:collapse;font-size:15px}
+.ptab th,.ptab td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.ptab th{font-weight:600;color:var(--dim);font-size:13px}
+.ptab td b{font-family:Newsreader,Georgia,serif;font-size:20px}
+.ptab td small{display:block;color:var(--dim);font-size:13px}
+@media(max-width:860px){.pay .g{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;color:var(--dim);font-size:13px}.stack td:empty{display:none}}
+</style>
+<section class="band pay" id="pay">
+ <div class="wrap">
+  <h2>Oracle's new co-CEO made 6,623 times its median worker in the year it cut 21,000 jobs</h2>
+  <p class="lead dim">CEO pay as reported in each company's 2026 proxy filing, beside the same company's cuts. Proxy totals include stock at grant-date value, which may never be realised.</p>
+  <div class="g">
+   <div class="ratio">
+    <span class="stamp" style="color:var(--manila);transform:none;margin-bottom:10px">Lifetime Achievement Award</span><br><span class="dim">Oracle co-CEO Clay Magouyrk earned</span>
+    <b>6,623×</b>
+    <span>the pay of Oracle's median employee in fiscal 2026: $627.5M against $94,740, in the year Oracle cut about 21,000 jobs.</span>
+    <div class="row" aria-hidden="true" id="ratiorow"></div>
+    <p class="note">One thin bar is the median worker; the red bar is the co-CEO, drawn to scale. Shareholder support for Oracle's pay plan fell to 64% from 82% a year earlier. Sources: <a href="https://www.calcalistech.com/ctechnews/article/clab37g3t">Calcalist</a>, <a href="https://fourweekmba.com/ai-oracle-pay-vote-falls-to-64-support-from-82-a-year-ago/">FourWeekMBA</a>.</p>
+   </div>
+   <div class="scroll">
+    <table class="ptab stack">
+     <thead><tr><th>Company</th><th>CEO pay (reported)</th><th>Cuts</th><th>Meanwhile</th></tr></thead>
+     <tbody id="paytab"></tbody>
+    </table>
+   </div>
+  </div>
+ </div>
+</section>
+
+<style>
+.sev .g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,48px);margin-top:22px;align-items:start}
+.sev h3{font-size:22px;margin-bottom:8px}
+.sbar{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:10px;align-items:center;margin:10px 0}
+.sbar .t{height:30px;position:relative}
+.sbar .t i{display:flex;align-items:center;height:100%;background:var(--manila);color:var(--bg);font-weight:700;font-size:14px;padding-left:8px;font-style:normal;white-space:nowrap}
+.sbar .t i.lo{background:var(--red)}
+.notice{display:grid;gap:12px}
+.notice article{background:var(--bg);border:1px solid var(--line);border-radius:4px;padding:14px 16px}
+.notice h4{margin:0 0 4px;font-size:16px}
+.notice p{margin:0;font-size:15px}
+.notice .warn{display:inline-block;margin-top:6px;font-size:13px;color:var(--manila)}
+@media(max-width:860px){.sev .g{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band alt sev" id="severance">
+ <div class="wrap">
+  <h2>How people were let go: Oracle's severance was about a third of Block's</h2>
+  <p class="lead dim">Severance for a US employee with five years' service, worked out from each company's announced formula. WARN notices are the US rule requiring 60 days' warning for large layoffs at one site.</p>
+  <div class="g">
+   <div>
+    <h3>Weeks of pay, five-year employee</h3>
+    <div id="sevbars"></div>
+    <p class="note">Amazon gave 90 days of paid time to find an internal role before its severance, whose size wasn't published; shown as the 13-week floor. Our arithmetic from the formulas cited at right.</p>
+   </div>
+   <div class="notice" id="notices"></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.ai .lead{margin-bottom:20px}
+.ai .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:14px}
+.ai article{border:1px solid var(--line);border-radius:4px;padding:16px;display:flex;flex-direction:column;gap:8px;background:var(--panel)}
+.ai h3{font-size:22px}
+.ai .tag{align-self:flex-start;font-size:13px;font-weight:700;padding:3px 9px;border-radius:99px;background:var(--line)}
+.ai .tag.k-replace{background:var(--red);color:#1a0d0b}.ai .tag.k-fund{background:var(--manila);color:#1b160b}.ai .tag.k-deny{background:var(--blue);color:#0d1020}.ai .tag.k-none{background:#3d4044;color:var(--ink)}
+.ai dl{margin:0;font-size:15px}.ai dt{color:var(--dim);font-size:13px;margin-top:6px}.ai dd{margin:0}
+.ai .src{font-size:13px;color:var(--dim);margin-top:auto}
+.rs{max-width:760px}.rs .row{display:grid;grid-template-columns:12em minmax(0,1fr) 4.5em;gap:10px;align-items:center;margin:8px 0;font-size:15px}
+.rs .t{height:22px;background:var(--line)}.rs .t i{display:block;height:100%;background:var(--dim)}.rs .row.ai .t i{background:var(--red)}.rs b{text-align:right}
+@media(max-width:600px){.rs .row{grid-template-columns:8.5em minmax(0,1fr) 4.2em}}
+.key{display:flex;flex-wrap:wrap;gap:8px 18px;margin:14px 0 18px;font-size:14px}
+</style>
+<section class="band ai" id="ai-claims">
+ <div class="wrap">
+  <h2>AI-washing index: "AI" explains some cuts, and mostly means paying for data centres</h2>
+  <p class="lead dim">What each company said, set against what it spent on AI that year. Only Block claimed outright that AI now does the work. More often, cutting people frees up cash for AI infrastructure, which is a budget choice rather than automation.</p>
+  <div class="rs" id="reasonbars" aria-label="November 2026 US job cuts by stated reason"></div>
+  <p class="note">November 2026 US job cuts by stated reason. AI was cited for 20,992, up from 1,265 in October. Source: Challenger Table 4, via <a href="https://fourweekmba.com/ai-blamed-for-20992-us-job-cuts-in-november-28-of-total/">FourWeekMBA</a>.</p>
+  <div class="key">
+   <span><span class="tag k-replace" style="padding:2px 8px;border-radius:99px;font-weight:700">AI replaces work</span> company says AI now does the jobs</span>
+   <span><span class="tag k-fund" style="padding:2px 8px;border-radius:99px;font-weight:700">Cuts fund AI</span> savings redirected to AI spending</span>
+   <span><span class="tag k-deny" style="padding:2px 8px;border-radius:99px;font-weight:700">AI denied</span> company says it isn't AI</span>
+   <span><span class="tag k-none" style="padding:2px 8px;border-radius:99px;font-weight:700">Not AI</span> another reason given</span>
+  </div>
+  <div class="grid" id="aigrid"></div>
+ </div>
+</section>
+
+<style>
+.rap .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:14px;margin-top:20px}
+.rap article{background:var(--bg);border:1px solid var(--line);border-radius:4px 14px 4px 4px;padding:16px;position:relative}
+.rap article::before{content:"";position:absolute;top:-1px;right:-1px;width:34%;height:9px;background:var(--manila);border-radius:0 14px 0 0;opacity:.8}
+.rap .hd{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.rap h3{font-size:24px}
+.rap .score{font-family:Newsreader,Georgia,serif;font-size:40px;line-height:1;color:var(--red)}
+.rap .score small{display:block;font-family:"Public Sans",sans-serif;font-size:12px;color:var(--dim);text-align:right}
+.rap .chips{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.rap .chips span{font-size:13px;padding:2px 8px;border:1px solid var(--line);border-radius:99px}
+.rap ol{margin:8px 0 0;padding-left:18px;font-size:14px}
+.rap li{margin:4px 0}
+.rap .meth{font-size:14px;color:var(--dim);max-width:75ch}
+</style>
+<section class="band alt rap" id="rap-sheets">
+ <div class="wrap">
+  <h2>The Inductees: every company's 2026 record in one plaque</h2>
+  <p class="meth">Ranked by Shame Score: 3 points per ruling against the company, 2 per settlement, 1 per breach it disclosed, half a point per claimed breach, minus 1 for an acquittal (a ruling in its favour). Layoffs are listed but not scored, because cutting jobs is legal. The score counts cases on this desk only; it is a reading aid, not a legal finding.</p>
+  <div class="grid" id="rapgrid"></div>
+ </div>
+</section>
+
+<style>
+.tl .months{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px;margin-top:22px;align-items:end}
+.tl .m{display:flex;flex-direction:column-reverse;gap:3px;min-height:150px}
+.tl .m i{display:block;height:14px;border-radius:2px}
+.tl .m i.layoffs{background:var(--ink)}.tl .m i.enforcement{background:var(--manila)}.tl .m i.breach{background:var(--blue)}.tl .m i.labour{background:var(--red)}
+.tl .ml{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px;font-size:13px;color:var(--dim);text-align:center;border-top:1px solid var(--line);padding-top:6px}
+.tl .lg{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;margin-top:12px}
+.tl .lg span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:6px;vertical-align:-1px;background:var(--c)}
+.tl .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,48px);margin-top:36px}
+.tl h3{font-size:22px;margin-bottom:6px}
+.hb{display:grid;grid-template-columns:9em minmax(0,1fr) 2.5em;gap:10px;align-items:center;margin:8px 0;font-size:15px}
+.hb .t{height:20px;background:var(--line)}.hb .t i{display:block;height:100%;background:var(--ink)}
+.hb b{text-align:right}
+.tl .mlist{margin-top:14px;font-size:15px}
+@media(max-width:760px){.tl .two{grid-template-columns:minmax(0,1fr)}.tl .ml span:nth-child(even){visibility:hidden}}
+</style>
+<section class="band tl" id="timeline">
+ <div class="wrap">
+  <h2>The year month by month: layoffs ran all year, while rulings and breaches clustered from June to October</h2>
+  <p class="lead dim">Each block is one case file, by the month it happened. Tap a month to list its cases.</p>
+  <div class="months" id="months" role="group" aria-label="Cases by month"></div>
+  <div class="ml"><span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span><span>May</span><span>Jun</span><span>Jul</span><span>Aug</span><span>Sep</span><span>Oct</span><span>Nov</span><span>Dec</span></div>
+  <div class="lg"><span style="--c:var(--ink)">Layoffs</span><span style="--c:var(--manila)">Fines &amp; enforcement</span><span style="--c:var(--blue)">Breaches &amp; privacy</span><span style="--c:var(--red)">Labour &amp; wages</span></div>
+  <div class="mlist" id="mlist"><span class="dim">Cases dated only to the year are left off the timeline.</span></div>
+  <div class="two">
+   <div><h3>By region</h3><div id="byregion"></div></div>
+   <div><h3>By sector</h3><div id="bysector"></div></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.cases .ctl{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 8px;align-items:center}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.cases .ctl input{flex:1 1 220px}
+.count{font-size:14px;color:var(--dim);margin:6px 0 14px}
+.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:14px}
+.case{background:var(--bg);border:1px solid var(--line);border-radius:4px;padding:16px;display:flex;flex-direction:column;gap:8px}
+.case .meta{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:13px;color:var(--dim);align-items:center}
+.case .cohd{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.case h3{font-size:21px}
+.case .co{font-weight:700;font-size:15px}
+.case p{margin:0;font-size:15px}
+.case .amt{font-family:Newsreader,Georgia,serif;font-size:22px}
+.case a.src{font-size:13px;margin-top:auto}
+.empty{padding:30px;text-align:center;color:var(--dim);border:1px dashed var(--line)}
+</style>
+<section class="band alt cases" id="case-files">
+ <div class="wrap">
+  <h2>Case files</h2>
+  <p class="lead dim">Layoffs, regulator actions, breaches and labour cases from 2026, US and Canada first. A settlement is not an admission of wrongdoing; a claimed breach size comes from the attackers unless the company confirmed it. Tap ☆ to nominate a company.</p>
+  <div class="ctl"><div class="chips" id="cats" role="group" aria-label="Category"></div></div>
+  <div class="ctl">
+   <select id="region" aria-label="Region"><option value="">All regions</option><option>US</option><option>Canada</option><option>EU</option><option>UK</option><option>Global</option><option>Asia-Pacific</option></select>
+   <select id="status" aria-label="Status"><option value="">Any status</option><option value="ruling">Ruling</option><option value="settlement">Settlement</option><option value="disclosed">Disclosed</option><option value="claimed">Claimed</option><option value="cleared">Acquitted</option></select>
+   <select id="sort" aria-label="Sort"><option value="date">Newest first</option><option value="co">Company A–Z</option></select>
+   <input id="q" type="search" placeholder="Search company or keyword" aria-label="Search">
+  </div>
+  <div class="count" id="count"></div>
+  <div class="list" id="list"></div>
+ </div>
+</section>
+
+<style>
+.watch .bar2{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:14px}
+.watch .bar2 select{flex:1 1 220px}
+.watch .pins{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.watch .pins button{display:inline-flex;gap:8px;align-items:center}
+.watch .feed{display:grid;gap:10px}
+.watch .feed div{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:12px;border-bottom:1px solid var(--line);padding:8px 0;font-size:15px}
+.watch .feed span{color:var(--dim);font-size:14px}
+</style>
+<section class="band watch" id="watchlist">
+ <div class="wrap">
+  <h2>Your nominees</h2>
+  <p class="lead dim">Companies you nominate are kept in this browser only. Their newest cases show here first.</p>
+  <div class="bar2"><select id="addco" aria-label="Company to nominate"></select><button type="button" id="addbtn">Nominate company</button></div>
+  <div class="pins" id="pins"></div>
+  <div class="feed" id="feed"></div>
+ </div>
+</section>
+
+<style>
+.sg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:20px}
+.sg div{background:var(--bg);padding:18px}
+.sg b{display:block;font-family:Newsreader,Georgia,serif;font-size:clamp(30px,3.6vw,44px);line-height:1}
+.sg span{display:block;font-size:15px;margin-top:6px}
+.sg a{font-size:13px;color:var(--dim)}
+</style>
+<section class="band alt" id="enforcement">
+ <div class="wrap">
+  <h2>The enforcement ledger, by the totals</h2>
+  <div class="sg" id="ledger"></div>
+ </div>
+</section>
+
+<style>
+.foot{border-top:3px double var(--line);font-size:15px}
+.foot .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:28px}
+.foot h3{font-size:22px;margin-bottom:8px}
+.foot dl{margin:0}.foot dt{margin-top:8px}.foot dd{margin:2px 0 0;color:var(--dim)}
+</style>
+<footer class="band foot">
+ <div class="wrap g">
+  <div>
+   <h3>How to read a status</h3>
+   <dl>
+    <dt><span class="stamp s-ruling">Ruling</span></dt><dd>A court, tribunal or regulator found a violation. May be under appeal.</dd>
+    <dt><span class="stamp s-settlement">Settlement</span></dt><dd>The company agreed to pay or change conduct; usually no admission of liability.</dd>
+    <dt><span class="stamp s-disclosed">Disclosed</span></dt><dd>The company announced it or reported it in a filing.</dd>
+    <dt><span class="stamp s-claimed">Claimed</span></dt><dd>Scale asserted by attackers or anonymous sources and not confirmed by the company.</dd>
+    <dt><span class="stamp s-cleared">Acquitted</span></dt><dd>A ruling that went the company's way, kept here for balance. Not a criminal acquittal; the name is a nod to the Hall.</dd>
+   </dl>
+  </div>
+  <div>
+   <h3>What this is, and isn't</h3>
+   <p class="dim">A researched snapshot compiled on 16 December 2026 from regulator releases, company filings and news reports. It does not refresh on its own yet. Figures are as reported; where sources disagree, the filing wins. Inclusion is not an accusation beyond what the cited record says. The AI-washing labels describe what each company said, not a judgment of its motives.</p>
+  </div>
+  <div>
+   <h3>Sources behind the trackers</h3>
+   <p class="dim">Challenger, Gray &amp; Christmas; company proxy statements, 10-K and 10-Q filings and WARN notices; SEC, FTC, DOJ, NLRB and US Department of Labor releases; European Commission and Irish Data Protection Commission; UK FCA; Competition Bureau Canada; the HHS breach portal and the Identity Theft Resource Center.</p>
+  </div>
+ </div>
+</footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmt=n=>n.toLocaleString('en-US');
+const link=([t,u])=>`<a href="${esc(u)}">${esc(t)}</a>`;
+
+/* ---------- hero bars ---------- */
+const CUTS=[["UPS","2026 plan",30000,0],["Canada Post","Restructuring",30000,1],["Oracle","FY to May 31",21000,0],["Amazon","January",16000,0],["Meta","May 20",8000,0],["Heineken","February",6000,0],["Microsoft","July",4800,0],["Dow","2026",4500,0],["Block","February",4000,0]];
+{const max=30000;$('cutbars').innerHTML=CUTS.map(([n,s,v,a])=>{const w=(v/max*100).toFixed(1),inside=w>32;return `<div class="bar"><div class="lab">${esc(n)}<small>${esc(s)}</small></div><div class="trk"><div class="fill${a?' att':''}${inside?'':' out'}" style="width:${w}%;--w:${w}%">${inside?fmt(v):`<i>${fmt(v)}</i>`}</div></div></div>`}).join('')}
+
+/* ---------- pay vs cuts ---------- */
+{const r=$('ratiorow');r.innerHTML='<i></i>'.repeat(24)+'<i class="big"></i>'+'<i></i>'.repeat(24)}
+const PAY=[
+ {co:"Oracle",pay:"$627.5M",who:"Co-CEO Clay Magouyrk, fiscal 2026; co-CEO Mike Sicilia $256.6M; chair Larry Ellison $131.0M",cut:"~21,000",cutn:"Net drop over fiscal 2026",mean:"Shares fell about 58% in the new co-CEOs' first year; severance and exit costs hit $1.84B",src:[["Calcalist","https://www.calcalistech.com/ctechnews/article/clab37g3t"],["FourWeekMBA","https://fourweekmba.com/ai-oracle-pay-vote-falls-to-64-support-from-82-a-year-ago/"]]},
+ {co:"Microsoft",pay:"$90.6M",who:"Satya Nadella, fiscal 2026, down 6% from a record $96.5M",cut:"~4,800",cutn:"July 2026, many in Xbox",mean:"Fiscal 2026 revenue up 18% to $331.8B; operating profit $155.2B",src:[["The Register","https://www.theregister.com/a/5305737"],["FourWeekMBA","https://fourweekmba.com/ai-microsoft-ceo-nadellas-pay-falls-6-to-90-6-million/"]]},
+ {co:"Meta",pay:"$25.1M",who:"Mark Zuckerberg, 2025; $1 salary, the rest mostly security, aircraft and an allowance",cut:"~8,000",cutn:"May 2026, about 10%",mean:"Bought back $0 of stock Jan–Sept 2026 (vs $26.2B in 2025) as AI capital spending took the cash",src:[["Fortune","https://fortune.com/2026/04/28/meta-q1-executive-stock-options-zuckerberg-9-trillion-valuation-moonshot/?rand=8593"],["FourWeekMBA","https://fourweekmba.com/ai-buybacks-hit-a-record-but-alphabet-and-meta-bought-back-0/"]]},
+ {co:"UPS",pay:"~$22.9M",who:"Carol Tomé, 2025 (third-party estimate from the proxy)",cut:"30,000",cutn:"Planned for 2026, after ~48,000 in 2025",mean:"Pay down about 5% from 2024",src:[["Quiver Quantitative","https://www.quiverquant.com/news/UNITED+PARCEL+SERVICE+INC+($UPS)+CEO+2025+Pay+Revealed"]]},
+ {co:"Amazon",pay:"$2.1M",who:"Andy Jassy, 2025: $365K salary plus $1.7M security and travel; $43M more in stock vested that year",cut:"16,000",cutn:"January 2026, after 14,000 in October 2025",mean:"Plans about $200B in 2026 capital spending, up from about $131B",src:[["TechSpot","https://www.techspot.com/news/112028-amazon-laid-off-30000-workers-while-ceo-andy.html"],["Reuters via Yahoo","https://finance.yahoo.com/news/amazon-projects-200-billion-capital-210517509.html"]]}
+];
+$('paytab').innerHTML=PAY.map(p=>`<tr><td><b>${esc(p.co)}</b></td><td><b>${esc(p.pay)}</b><small>${esc(p.who)}</small></td><td><b>${esc(p.cut)}</b><small>${esc(p.cutn)}</small></td><td>${esc(p.mean)}<small>${p.src.map(link).join(', ')}</small></td></tr>`).join('');
+
+/* ---------- severance ---------- */
+const SEV=[["Meta",26,0],["Block",25,0],["Amazon",13,0],["Oracle",8,1]];
+$('sevbars').innerHTML=SEV.map(([c,w,lo])=>`<div class="sbar"><b>${c}</b><div class="t"><i class="${lo?'lo':''}" style="width:${(w/26*100).toFixed(1)}%">${w}${c==='Amazon'?'+':''} wks</i></div></div>`).join('');
+const NOTICE=[
+ {co:"Oracle · 31 March and 14 Sept",t:"A 6 a.m. email from \"Oracle Leadership\" told staff that day was their last; some lost system access before the notice arrived. US severance: four weeks plus one week per extra year, capped at 26.",w:"WARN filings found: 491 in Washington, 539 in Kansas City",src:[["CIO","https://www.cio.com/article/4153113/oracle-cuts-up-to-30000-jobs-globally-putting-enterprise-support-and-roadmaps-at-risk.html"],["IBTimes","https://www.ibtimes.co.uk/oracle-global-layoffs-30000-employees-ai-expansion-1789857"],["The Register","https://www.theregister.com/2026/04/01/laidoff_oracle_workers/"]]},
+ {co:"Block · 26 Feb, again 4 Nov",t:"February: 20 weeks' pay plus a week per year, equity vested to end of May, six months' health care, devices and $5,000. The cuts cost $450–500M. November round: at least seven weeks plus a week per year.",w:"Second round came a day after Block raised its profit forecast",src:[["TechCrunch","https://techcrunch.com/?p=3097682"],["Fast Company","https://www.fastcompany.com/91636771/w_32"],["Samfiru Tumarkin","https://stlawyers.ca/?p=94480"]]},
+ {co:"Meta · 20 May",t:"16 weeks' base pay plus two weeks per year of service, with health insurance for employees and dependents for 18 months. North American staff were told to work from home that day.",w:"Notices went out by email, starting in Singapore at 4 a.m.",src:[["TechRepublic","https://www.techrepublic.com/fr/article/meta-layoffs-10-percent-workforce-2026/"],["Yahoo / Quartz","https://finance.yahoo.com/sectors/technology/articles/meta-layoffs-2026-8-000-114209703.html"]]},
+ {co:"Amazon · 28 January",t:"US staff got 90 days to find an internal role, then severance, outplacement and health benefits.",w:"California's workforce agency had no WARN notice on announcement day",src:[["NBC","https://www.nbcnewyork.com/news/business/amazon-cuts-16000-jobs-latest-layoffs/6451179/"],["AP via Star Tribune","https://www.startribune.com/amazon-cuts-16000-jobs-in-the-latest-round-of-layoffs/601572363"]]}
+];
+$('notices').innerHTML=NOTICE.map(n=>`<article><h4>${esc(n.co)}</h4><p>${esc(n.t)}</p><span class="warn">${esc(n.w)}</span><p class="note" style="margin-top:6px">${n.src.map(link).join(', ')}</p></article>`).join('');
+
+/* ---------- AI-washing ---------- */
+const REASONS=[["Market or economic conditions",25107],["Artificial intelligence",20992,1],["Closing",10074],["Restructuring",8092],["Voluntary severance or buyouts",6000]];
+$('reasonbars').innerHTML=REASONS.map(([l,v,ai])=>`<div class="row${ai?' ai':''}"><span>${esc(l)}</span><div class="t"><i style="width:${(v/25107*100).toFixed(1)}%"></i></div><b>${fmt(v)}</b></div>`).join('');
+const AIK={replace:"AI replaces work",fund:"Cuts fund AI",deny:"AI denied",none:"Not AI"};
+const AI=[
+ {co:"Block",k:"replace",said:"Dorsey said AI tools let a far smaller company do the work, and that the business was strong.",spend:"Cut 40% of staff; shares rose about 25% after hours.",check:"Gave little detail on which roles AI replaced; analysts questioned whether AI or cost was the driver.",src:[["Bloomberg via Staffing Industry","https://www.staffingindustry.com/news/global-daily-news/jack-dorseys-block-slashes-nearly-half-its-staff-in-ai-bet"]]},
+ {co:"Oracle",k:"fund",said:"Its annual filing names AI as a reason for the 21,000 drop.",spend:"Raised $43B in debt and $5B in equity for its AI buildout.",check:"An analyst put it this way: the money saved goes to AI infrastructure. That is reallocation, not automation.",src:[["The Next Web","https://thenextweb.com/news/oracle-21000-layoffs-ai-data-centres"],["AOL","https://www.aol.com/articles/oracle-reveals-laid-off-company-173135767.html"]]},
+ {co:"Meta",k:"fund",said:"Cuts were described as offsetting other investments and flattening teams into AI pods.",spend:"2026 capital spending guided to $135–145B; 7,000 staff moved to AI work.",check:"Still paying top dollar for elite AI researchers while cutting elsewhere.",src:[["Engadget","https://engadget.com/2178378/meta-reportedly-lays-off-8000-employees/"],["The Next Web","https://thenextweb.com/news/meta-layoffs-8000-ai-restructuring-may-2026"]]},
+ {co:"Pinterest",k:"fund",said:"Cut under 15% of staff to reallocate resources to AI-focused roles and products.",spend:"Hiring \"AI-proficient talent\" while shrinking.",check:"Shares fell about 10%; an analyst called the cuts more defensive than strategic.",src:[["Reuters via Yahoo","https://finance.yahoo.com/news/pinterest-cuts-15-jobs-prioritize-125055915.html"],["CBS News","https://www.cbsnews.com/amp/news/pinterest-layoffs-workforce-artificial-intelligence"]]},
+ {co:"Amazon",k:"deny",said:"Jassy said the cuts weren't about finances or AI: \"It's culture.\" HR cited removing layers and bureaucracy.",spend:"About $200B planned capital spending in 2026, mostly for AI data centres.",check:"Jassy wrote in 2025 that AI would shrink the corporate workforce over the next few years.",src:[["NBC Bay Area","https://www.nbcbayarea.com/news/business/amazon-cuts-16000-jobs-latest-layoffs/"],["TechCrunch","https://techcrunch.com/2026/01/28/amazon-says-it-is-laying-off-16000-employees"]]},
+ {co:"Microsoft",k:"none",said:"Framed as a reset of the Xbox gaming business.",spend:"Fiscal 2026 revenue up 18%.",check:"No AI reason given for this round.",src:[["Fox 13 Seattle","https://www.fox13seattle.com/news/2026-layoffs-list-companies-cutting-jobs-year"]]}
+];
+$('aigrid').innerHTML=AI.map(a=>`<article><span class="tag k-${a.k}">${AIK[a.k]}</span><h3>${esc(a.co)}</h3><dl><dt>What they said</dt><dd>${esc(a.said)}</dd><dt>Meanwhile</dt><dd>${esc(a.spend)}</dd><dt>Reality check</dt><dd>${esc(a.check)}</dd></dl><div class="src">${a.src.map(link).join(', ')}</div></article>`).join('');
+
+/* ---------- cases ---------- */
+const CASES=[
+ {d:"2026-01-28",co:"Amazon",cat:"layoffs",r:"US",s:"disclosed",h:"Cuts about 16,000 corporate roles",p:"Second large round in three months, after roughly 14,000 cuts in October 2025.",a:"16,000 jobs",u:"https://techcrunch.com/2026/01/28/amazon-says-it-is-laying-off-16000-employees"},
+ {d:"2026-01-27",co:"Pinterest",cat:"layoffs",r:"US",s:"disclosed",h:"Cuts under 15% of staff to reallocate money to AI",p:"Disclosed in an SEC filing; fewer than about 780 roles, plus office closures.",a:"<15% of staff",u:"https://finance.yahoo.com/news/pinterest-cuts-15-jobs-prioritize-125055915.html"},
+ {d:"2026-02-26",co:"Block",cat:"layoffs",r:"US",s:"disclosed",h:"Cuts nearly half its workforce, citing AI",p:"More than 4,000 roles; headcount falls from about 10,000 to under 6,000. The CEO said the business was strong.",a:"4,000+ jobs",u:"https://finance.yahoo.com/news/blocks-ai-driven-staff-purge-174137388.html"},
+ {d:"2026-11-04",co:"Block",cat:"layoffs",r:"US",s:"disclosed",h:"Second round of 2026 layoffs, a day after raising its forecast",p:"Size not disclosed; smaller severance than February.",a:"",u:"https://www.fastcompany.com/91636771/w_32"},
+ {d:"2026-02",co:"Heineken",cat:"layoffs",r:"EU",s:"disclosed",h:"Plans up to 6,000 job cuts worldwide",p:"Nearly 7% of about 87,000 employees, as beer demand weakens.",a:"6,000 jobs",u:"https://www.fox6now.com/news/2026-layoffs-list-companies-cutting-jobs-year"},
+ {d:"2026",co:"Dow",cat:"layoffs",r:"US",s:"disclosed",h:"Cuts 4,500 jobs, leaning on AI and automation",p:"",a:"4,500 jobs",u:"https://www.fox5atlanta.com/news/2026-layoffs-list-companies-cutting-jobs-year"},
+ {d:"2026-01",co:"UPS",cat:"layoffs",r:"US",s:"disclosed",h:"Plans to shed 30,000 more jobs in 2026",p:"Follows about 48,000 cuts in 2025.",a:"30,000 jobs",u:"https://www.globest.com/amp/2026/02/02/record-profits-rising-layoffs-whats-really-driving-job-cuts/"},
+ {d:"2026-03-31",co:"Oracle",cat:"layoffs",r:"Global",s:"disclosed",h:"Largest layoff in its history, by 6 a.m. email",p:"Its filing later confirmed headcount fell 13% to 141,000 by May 31, with $1.84B in severance and exit costs.",a:"21,000 jobs",u:"https://thenextweb.com/news/oracle-21000-layoffs-ai-data-centres"},
+ {d:"2026-09-14",co:"Oracle",cat:"layoffs",r:"Global",s:"disclosed",h:"Another round of same-day termination emails",p:"Size undisclosed; restructuring budget raised to $2.8B.",a:"",u:"https://www.cio.com/article/4222306/oracle-forecasts-33-increase-in-restructuring-costs-as-new-round-of-layoffs-hits.html"},
+ {d:"2026-05-20",co:"Meta",cat:"layoffs",r:"Global",s:"disclosed",h:"Lays off about 8,000 and closes 6,000 open roles",p:"Roughly 10% of staff, with another 7,000 reassigned to AI work.",a:"8,000 jobs",u:"https://www.opb.org/article/2026/04/23/meta-will-lay-off-10percent-of-its-staff/"},
+ {d:"2026-05",co:"Intuit",cat:"layoffs",r:"US",s:"disclosed",h:"Plans to cut about 17% of full-time staff",p:"Disclosed in an SEC filing; no exact number given.",a:"~17% of staff",u:"https://www.channelinsider.com/channel-business/news-biggest-tech-layoffs-2026/"},
+ {d:"2026-05",co:"Cisco",cat:"layoffs",r:"US",s:"disclosed",h:"Announces fewer than 4,000 job cuts",p:"Plus 182 more in California notices effective January 2027.",a:"<4,000 jobs",u:"https://www.channelinsider.com/channel-business/news-biggest-tech-layoffs-2026/"},
+ {d:"2026-07",co:"Microsoft",cat:"layoffs",r:"Global",s:"disclosed",h:"Cuts about 4,800 jobs, many in Xbox",p:"About 2.1% of its global workforce.",a:"4,800 jobs",u:"https://www.fox5dc.com/news/2026-layoffs-list-companies-cutting-jobs-year"},
+ {d:"2026-10",co:"Netflix",cat:"layoffs",r:"US",s:"disclosed",h:"Cuts about 1,000 jobs",p:"Roughly 6% of staff across product, technology, legal and HR.",a:"1,000 jobs",u:"https://www.fox7austin.com/news/2026-layoffs-list-companies-cutting-jobs-year"},
+ {d:"2026",co:"eBay",cat:"layoffs",r:"US",s:"disclosed",h:"Second round of 2026 cuts, about 1,000 jobs",p:"About 9% of the workforce.",a:"1,000 jobs",u:"https://www.fox7austin.com/news/2026-layoffs-list-companies-cutting-jobs-year"},
+ {d:"2026-11",co:"Canva",cat:"layoffs",r:"Asia-Pacific",s:"disclosed",h:"Restructuring affects 1,271 people",p:"Not all will leave; some were asked to change roles or relocate.",a:"1,271 affected",u:"https://www.channelinsider.com/channel-business/news-biggest-tech-layoffs-2026/"},
+ {d:"2026-11",co:"Procter & Gamble",cat:"layoffs",r:"US",s:"disclosed",h:"Plans to cut 20–30% of its product-supply workforce by 2030",p:"Including contractors, as it automates its supply chain.",a:"20–30% of unit",u:"https://stockanalysis.com/news/us-job-cuts-november-2026/"},
+ {d:"2026",co:"Canada Post",cat:"layoffs",r:"Canada",s:"disclosed",h:"Confirms 30,000 job cuts, mostly through attrition",p:"Follows a 2025 loss of more than $1.5B.",a:"30,000 jobs",u:"https://www.hcamag.com/ca/news/general/canada-post-confirms-its-slashing-30000-jobs/572741"},
+ {d:"2026-01-22",co:"Government of Canada",cat:"layoffs",r:"Canada",s:"disclosed",h:"Federal job-cut notices go out across departments",p:"Part of a plan to eliminate 16,000 public service jobs by 2029.",a:"16,000 by 2029",u:"https://www.globalgovernmentforum.com/details-emerge-of-canadian-public-service-job-cuts-as-thousands-receive-layoff-notices/"},
+ {d:"2026-10",co:"Stelco",cat:"layoffs",r:"Canada",s:"disclosed",h:"Issues layoff notices at its Hamilton steel plant",p:"Came as Canada lost 68,000 jobs in September.",a:"",u:"https://www.ctvnews.ca/politics/article/whats-my-future-steelworkers-face-new-reality-as-stelco-issues-layoff-notices/"},
+ {d:"2026-11",co:"Lightspeed Commerce",cat:"layoffs",r:"Canada",s:"disclosed",h:"Cuts 250 roles in a company-wide restructuring",p:"",a:"250 jobs",u:"https://stlawyers.ca/blog-news/canada-layoffs-2026-what-they-mean-your-legal-rights/"},
+
+ {d:"2026-07-23",co:"Google",cat:"enforcement",r:"EU",s:"ruling",h:"Fined €890M under the Digital Markets Act",p:"€460M for favouring its own services in Search and €430M for restricting app developers' steering on Google Play.",a:"€890M",u:"https://digital-markets-act.ec.europa.eu/commission-fines-google-eur890-million-breaches-digital-markets-act-2026-07-23_en"},
+ {d:"2026-09-21",co:"Google",cat:"breach",r:"EU",s:"ruling",h:"Irish regulator fines Google €403M over location data",p:"GDPR decision on Web & App Activity, Location History and Location Accuracy, 2018 to 2020.",a:"€403M",u:"https://www.edpb.europa.eu/news/the-irish-data-protection-commission-fines-google-403-000-000-eur-following-inquiry-into_en"},
+ {d:"2026-08",co:"Meta",cat:"enforcement",r:"US",s:"settlement",h:"Settles teen mental-health litigation with state attorneys general",p:"Agreement with 52 attorneys general provides for payments of up to about $18.59B; Meta took a $9.89B charge in Q3.",a:"Up to $18.59B",u:"https://seekingalpha.com/pr/20695263"},
+ {d:"2026-01-14",co:"Kaiser Permanente",cat:"enforcement",r:"US",s:"settlement",h:"Pays $556M to settle Medicare Advantage fraud allegations",p:"Among the largest amounts an insurer has paid to resolve such claims.",a:"$556M",u:"https://news.bgov.com/white-collar-and-criminal-law/kaiser-settles-medicare-fraud-allegations-for-556-million"},
+ {d:"2026",co:"Perfectus Aluminum",cat:"enforcement",r:"US",s:"settlement",h:"Pays $549.5M over evaded customs duties",p:"The largest customs-duty False Claims Act resolution on record.",a:"$549.5M",u:"https://www.justice.gov/opa/pr/perfectus-aluminum-inc-and-related-companies-agree-pay-5495m-settle-false-claims-act"},
+ {d:"2026-09",co:"CVS",cat:"enforcement",r:"US",s:"settlement",h:"Agrees to pay $189M to resolve False Claims Act claims",p:"Settlement with the Justice Department and HHS inspector general.",a:"$189M",u:"https://www.justice.gov/opa/media/1465566/dl"},
+ {d:"2026-02-04",co:"Express Scripts",cat:"enforcement",r:"US",s:"settlement",h:"Settles FTC insulin-rebate case",p:"Expected to cut patients' out-of-pocket costs by up to $7B over 10 years.",a:"",u:"https://www.ftc.gov/bureaus/bureau-competition"},
+ {d:"2026-04",co:"StubHub",cat:"enforcement",r:"US",s:"settlement",h:"Pays $10M over junk-fee charges",p:"Settles FTC allegations under the Rule on Unfair or Deceptive Fees.",a:"$10M",u:"https://search.ftc.gov/legal-library/browse/cases-proceedings?page=5"},
+ {d:"2026-10-28",co:"Rogers Communications",cat:"enforcement",r:"Canada",s:"ruling",h:"Ordered to pay C$15M over misleading 'Infinite' plan ads",p:"Competition Tribunal ruling; Rogers says it stands behind its advertising.",a:"C$15M",u:"https://www.ibtimes.co.uk/rogers-pay-fine-misleading-unlimited-wireless-ads-1829067"},
+ {d:"2026-09-24",co:"Kalibrate",cat:"enforcement",r:"Canada",s:"settlement",h:"Consent agreement over gas-station pricing data",p:"Must stop sharing competitively sensitive retailer data.",a:"",u:"https://www.canada.ca/en/competition-bureau/news/2026/09/competition-bureau-secures-agreement-with-kalibrate-to-protect-competition-in-the-retail-gas-industry.html"},
+ {d:"2026",co:"John Wood Group",cat:"enforcement",r:"UK",s:"ruling",h:"FCA fines it £12.99M for misleading financial statements",p:"The largest UK FCA fine of the first half of 2026.",a:"£12.99M",u:"https://www.skillcast.com/blog/highest-fca-fines-2026"},
+
+ {d:"2026-05-01",co:"Instructure (Canvas)",cat:"breach",r:"Global",s:"claimed",h:"Canvas breach; attackers claim 275M people across 9,000 schools",p:"Instructure confirmed data was taken but not the claimed scale, and later reached a deal with the attackers.",a:"275M claimed",u:"https://bleepingcomputer.com/news/security/instructure-confirms-data-breach-shinyhunters-claims-attack"},
+ {d:"2026-10-29",co:"Arara",cat:"breach",r:"Asia-Pacific",s:"disclosed",h:"Largest confirmed 2026 breach: 81.3M email addresses",p:"Japanese email delivery service; a count of addresses, not people.",a:"81.3M addresses",u:"https://www.stingrai.io/blog/biggest-data-breaches-2026"},
+ {d:"2026-08",co:"DentaQuest",cat:"breach",r:"US",s:"disclosed",h:"Breach affects 15M people, 2026's largest US health breach",p:"Exposed Social Security numbers and dental or vision health information.",a:"15M people",u:"https://www.techrepublic.com/article/news-dentaquest-data-breach-15-million/"},
+ {d:"2026-07",co:"AssuranceAmerica",cat:"breach",r:"US",s:"disclosed",h:"Hackers stole data of 6.9M people, including licence numbers",p:"The largest known theft of US driver's licence data this year.",a:"6.9M people",u:"https://guard.io/blog/biggest-data-breaches-2026"},
+ {d:"2026-08-28",co:"McKesson",cat:"breach",r:"US",s:"claimed",h:"Discloses incident; attackers claim 284M patient records",p:"McKesson has confirmed neither the record count nor a reported $55.2M demand.",a:"284M claimed",u:"https://www.pkware.com/blog/monthly-breach-report-september-2020-edition"},
+
+ {d:"2026-09-04",co:"Starbucks",cat:"labour",r:"US",s:"ruling",h:"Appeals court upholds most NLRB findings from Buffalo",p:"The Fifth Circuit enforced most unfair labour practice holdings and a bargaining order at one store.",a:"",u:"https://news.bgov.com/daily-labor-report/starbucks-cant-escape-lions-share-of-nlrb-buffalo-decision"},
+ {d:"2026-06-05",co:"Starbucks",cat:"labour",r:"US",s:"ruling",h:"NLRB finds it changed dress-code enforcement without bargaining",p:"A second same-day decision found it illegally questioned individual workers.",a:"",u:"https://news.bgov.com/in-house-counsel/nlrb-finds-starbucks-violated-labor-law-in-pair-of-new-opinions"},
+ {d:"2026-08-05",co:"Starbucks",cat:"labour",r:"US",s:"cleared",h:"Wins shift-borrowing threat case at the NLRB",p:"A divided board overturned a judge's finding that a manager's comment was an unlawful threat.",a:"",u:"https://news.bloomberglaw.com/daily-labor-report/starbucks-wins-shift-borrowing-threat-case-at-us-labor-board"},
+ {d:"2026-11-16",co:"Premier Concrete Systems",cat:"labour",r:"US",s:"settlement",h:"Owes more than $2M to 323 construction workers",p:"Consent judgment over cash straight-time pay with no overtime premium.",a:"$2M+",u:"https://www.dol.gov/index.php/newsroom/releases/whd/whd20261118"},
+ {d:"2026-06-23",co:"The State Group Industrial",cat:"labour",r:"US",s:"settlement",h:"Pays $1.73M back wages to 1,666 workers at Ford's EV campus",p:"Left incentive bonuses out of overtime calculations.",a:"$1.73M",u:"https://www.dol.gov/newsroom/releases/whd/whd20260623"}
+];
+const SECTOR={"Amazon":"Tech","Pinterest":"Tech","Block":"Finance & fintech","Heineken":"Consumer goods","Dow":"Industrial","UPS":"Logistics","Oracle":"Tech","Meta":"Tech","Intuit":"Tech","Cisco":"Tech","Microsoft":"Tech","Netflix":"Media & telecom","eBay":"Tech","Canva":"Tech","Procter & Gamble":"Consumer goods","Canada Post":"Logistics","Government of Canada":"Public sector","Stelco":"Industrial","Lightspeed Commerce":"Tech","Google":"Tech","Kaiser Permanente":"Health","Perfectus Aluminum":"Industrial","CVS":"Health","Express Scripts":"Health","StubHub":"Tech","Rogers Communications":"Media & telecom","Kalibrate":"Tech","John Wood Group":"Industrial","Instructure (Canvas)":"Tech","Arara":"Tech","DentaQuest":"Health","AssuranceAmerica":"Finance & fintech","McKesson":"Health","Starbucks":"Consumer goods","Premier Concrete Systems":"Industrial","The State Group Industrial":"Industrial"};
+
+const CATS=[["","All"],["layoffs","Layoffs"],["enforcement","Fines & enforcement"],["breach","Breaches & privacy"],["labour","Labour & wages"],["watch","★ Nominees"]];
+const SL={ruling:"Ruling",settlement:"Settlement",disclosed:"Disclosed",claimed:"Claimed",cleared:"Acquitted"};
+const CL=Object.fromEntries(CATS);
+const MON=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+const showDate=d=>{const [y,m,day]=d.split('-');return m?(day?`${+day} ${MON[m-1]} ${y}`:`${MON[m-1]} ${y}`):y};
+const COS=[...new Set(CASES.map(c=>c.co))].sort((a,b)=>a.localeCompare(b));
+
+let st={cat:"",r:"",s:"",sort:"date",q:""},watch=["Oracle","Meta"];
+try{const v=JSON.parse(localStorage.getItem('acct-desk')||'{}');Object.assign(st,v.st||{});if(Array.isArray(v.watch))watch=v.watch.filter(c=>COS.includes(c))}catch(e){}
+const save=()=>{try{localStorage.setItem('acct-desk',JSON.stringify({st,watch}))}catch(e){}};
+const starBtn=co=>`<button type="button" class="star" data-star="${esc(co)}" aria-pressed="${watch.includes(co)}" aria-label="Nominate ${esc(co)}">${watch.includes(co)?'★':'☆'}</button>`;
+
+/* rap sheets */
+const PTS={ruling:3,settlement:2,disclosed:1,claimed:.5,cleared:-1};
+function drawRap(){
+ const by={};
+ for(const c of CASES)(by[c.co]??=[]).push(c);
+ const rows=Object.entries(by).map(([co,cs])=>{
+  const scored=cs.filter(c=>c.cat!=='layoffs');
+  const score=scored.reduce((t,c)=>t+(PTS[c.s]??0),0);
+  return {co,cs,score,lay:cs.filter(c=>c.cat==='layoffs').length};
+ }).filter(r=>r.cs.length>1||r.score>=2).sort((a,b)=>b.score-a.score||b.cs.length-a.cs.length);
+ $('rapgrid').innerHTML=rows.map(r=>{
+  const n={};for(const c of r.cs)n[c.cat]=(n[c.cat]||0)+1;
+  return `<article><div class="hd"><div><h3>${esc(r.co)}</h3><span class="dim" style="font-size:14px">${esc(SECTOR[r.co]||'')}</span></div><div style="display:flex;gap:10px;align-items:flex-start"><div class="score">${r.score%1?r.score.toFixed(1):r.score}<small>Shame Score</small></div>${starBtn(r.co)}</div></div><div class="chips">${Object.entries(n).map(([k,v])=>`<span>${v} ${esc(CL[k])}</span>`).join('')}</div><ol>${r.cs.sort((a,b)=>b.d.localeCompare(a.d)).map(c=>`<li><span class="stamp s-${c.s}" style="font-size:11px">${SL[c.s]}</span> ${esc(showDate(c.d))}: ${esc(c.h)}</li>`).join('')}</ol></article>`;
+ }).join('');
+}
+
+/* timeline + breakdowns */
+let selMonth=-1;
+function drawTimeline(){
+ const months=Array.from({length:12},()=>[]);
+ for(const c of CASES){const m=c.d.split('-')[1];if(m)months[+m-1].push(c)}
+ const order=["layoffs","enforcement","breach","labour"];
+ $('months').innerHTML=months.map((cs,i)=>`<button type="button" class="m" data-m="${i}" aria-label="${MON[i]}: ${cs.length} cases" aria-pressed="${selMonth===i}" style="background:none;border:${selMonth===i?'1px solid var(--manila)':'1px solid transparent'};padding:2px;min-height:150px">${cs.slice().sort((a,b)=>order.indexOf(a.cat)-order.indexOf(b.cat)).map(c=>`<i class="${c.cat}" title="${esc(c.co)}"></i>`).join('')}</button>`).join('');
+ if(selMonth>=0){const cs=months[selMonth];$('mlist').innerHTML=`<b>${MON[selMonth]} 2026 · ${cs.length} cases</b><ul style="margin:6px 0 0;padding-left:18px">${cs.map(c=>`<li><b>${esc(c.co)}</b>: ${esc(c.h)} <a href="${esc(c.u)}" style="font-size:13px">source</a></li>`).join('')}</ul>`}
+ const hb=(el,key)=>{const t={};for(const c of CASES){const k=key(c);t[k]=(t[k]||0)+1}const e=Object.entries(t).sort((a,b)=>b[1]-a[1]),mx=e[0][1];$(el).innerHTML=e.map(([k,v])=>`<div class="hb"><span>${esc(k)}</span><div class="t"><i style="width:${(v/mx*100).toFixed(1)}%"></i></div><b>${v}</b></div>`).join('')};
+ hb('byregion',c=>c.r);hb('bysector',c=>SECTOR[c.co]||'Other');
+}
+$('months').addEventListener('click',e=>{const b=e.target.closest('[data-m]');if(b){selMonth=+b.dataset.m===selMonth?-1:+b.dataset.m;drawTimeline();if(selMonth<0)$('mlist').innerHTML='<span class="dim">Cases dated only to the year are left off the timeline.</span>'}});
+
+/* case list */
+$('cats').innerHTML=CATS.map(([k,l])=>`<button type="button" data-k="${k}">${l}</button>`).join('');
+function drawCases(){
+ const q=st.q.trim().toLowerCase();
+ let rows=CASES.filter(c=>(!st.cat||(st.cat==='watch'?watch.includes(c.co):c.cat===st.cat))&&(!st.r||c.r===st.r)&&(!st.s||c.s===st.s)&&(!q||(c.co+' '+c.h+' '+c.p).toLowerCase().includes(q)));
+ rows.sort(st.sort==='co'?(a,b)=>a.co.localeCompare(b.co):(a,b)=>b.d.localeCompare(a.d));
+ for(const b of $('cats').children)b.setAttribute('aria-pressed',b.dataset.k===st.cat);
+ $('count').textContent=`${rows.length} of ${CASES.length} case files`;
+ $('list').innerHTML=rows.length?rows.map(c=>`<article class="case"><div class="meta"><span class="stamp s-${c.s}">${SL[c.s]}</span><span>${esc(showDate(c.d))}</span><span>${esc(c.r)}</span><span>${esc(CL[c.cat])}</span></div><div class="cohd"><span class="co">${esc(c.co)}</span>${starBtn(c.co)}</div><h3>${esc(c.h)}</h3>${c.a?`<div class="amt">${esc(c.a)}</div>`:''}${c.p?`<p class="dim">${esc(c.p)}</p>`:''}<a class="src" href="${esc(c.u)}">Read the source</a></article>`).join(''):`<div class="empty">${st.cat==='watch'?'No nominees yet. Tap ☆ on any case or inductee to nominate a company.':'No case files match these filters.'}</div>`;
+}
+
+/* watchlist */
+function drawWatch(){
+ $('addco').innerHTML=COS.filter(c=>!watch.includes(c)).map(c=>`<option>${esc(c)}</option>`).join('');
+ $('pins').innerHTML=watch.length?watch.map(c=>`<button type="button" data-unpin="${esc(c)}" aria-label="Withdraw nomination for ${esc(c)}">★ ${esc(c)} <span aria-hidden="true">×</span></button>`).join(''):'<span class="dim">No nominees yet.</span>';
+ const f=CASES.filter(c=>watch.includes(c.co)).sort((a,b)=>b.d.localeCompare(a.d));
+ $('feed').innerHTML=f.map(c=>`<div><span>${esc(showDate(c.d))}</span><div><b>${esc(c.co)}</b> <span class="stamp s-${c.s}" style="font-size:11px">${SL[c.s]}</span> ${esc(c.h)} · <a href="${esc(c.u)}" style="font-size:13px">source</a></div></div>`).join('');
+}
+function all(){drawCases();drawRap();drawWatch();save()}
+function toggle(co){watch=watch.includes(co)?watch.filter(x=>x!==co):[...watch,co];all()}
+document.addEventListener('click',e=>{const s=e.target.closest('[data-star]');if(s)toggle(s.dataset.star);const u=e.target.closest('[data-unpin]');if(u)toggle(u.dataset.unpin)});
+$('addbtn').addEventListener('click',()=>{const v=$('addco').value;if(v&&!watch.includes(v))toggle(v)});
+$('cats').addEventListener('click',e=>{const b=e.target.closest('button');if(b){st.cat=b.dataset.k;drawCases();save()}});
+for(const [id,k] of [['region','r'],['status','s'],['sort','sort']]){$(id).value=st[k];$(id).addEventListener('change',e=>{st[k]=e.target.value;drawCases();save()})}
+$('q').value=st.q;$('q').addEventListener('input',e=>{st.q=e.target.value;drawCases();save()});
+drawTimeline();all();
+
+/* ledger */
+const LEDGER=[
+ ["$825.4B","S&P 500 buybacks in the first nine months of 2026, a record, even as Meta and Alphabet bought back nothing","Birinyi via FourWeekMBA","https://fourweekmba.com/ai-buybacks-hit-a-record-but-alphabet-and-meta-bought-back-0/"],
+ ["€7.1B","GDPR fines across Europe since 2018, €4.04B of it from Ireland's regulator","DLA Piper, Jan 2026","https://www.dlapiper.com/en/insights/publications/2026/01/dla-piper-gdpr-fines-and-data-breach-survey-january-2026"],
+ ["$1.8B+","False Claims Act settlements and judgments in the first half of 2026","Gibson Dunn","https://www.gibsondunn.com/wp-content/uploads/2026/07/false-claims-act-2026-mid-year-update.pdf"],
+ ["£577M","UK FCA fines this year, a six-year high driven by four large penalties","RPC via Professional Adviser","https://www.professionaladviser.com/news/4042306/fca-fines-hit"],
+ ["471.2M","US breach victim notices in H1 2026 alone, already more than all of 2025","ITRC via UpGuard","https://www.upguard.com/blog/biggest-data-breaches-in-us-history"]
+];
+$('ledger').innerHTML=LEDGER.map(([n,t,s,u])=>`<div><b>${n}</b><span>${esc(t)}</span><a href="${esc(u)}">${esc(s)}</a></div>`).join('');
+}
+</script>
+
+<script>
+{
+const fr=document.getElementById('memeframe'),ms=[...fr.querySelectorAll('[data-meme]')];
+const d=new Date(),day=Math.floor((d-new Date(d.getFullYear(),0,0))/864e5);
+let i=day%ms.length;
+const fit=()=>{const k=fr.clientWidth/540;for(const m of ms)m.style.transform=`scale(${k})`};
+const show=()=>{ms.forEach((m,j)=>m.hidden=j!==i);fit()};
+new ResizeObserver(fit).observe(fr);
+document.getElementById('memeprev').onclick=()=>{i=(i+ms.length-1)%ms.length;show()};
+document.getElementById('memenext').onclick=()=>{i=(i+1)%ms.length;show()};
+document.getElementById('memecopy').onclick=async()=>{try{await navigator.clipboard.writeText(location.href.split('#')[0]+'#meme');document.getElementById('memenote').textContent='Link copied.'}catch(e){document.getElementById('memenote').textContent='Copy failed: '+location.href.split('#')[0]+'#meme'}};
+show();
+}
+</script>
+</body>
+</html>
