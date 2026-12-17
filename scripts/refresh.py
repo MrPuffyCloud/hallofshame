@@ -62,7 +62,8 @@ def parse_date(s):
               lambda x: datetime.fromisoformat(x.replace("Z", "+00:00")),
               lambda x: datetime.fromtimestamp(int(x), timezone.utc),
               lambda x: datetime.strptime(x[:10], "%Y-%m-%d"),
-              lambda x: datetime.strptime(x, "%m/%d/%Y")):
+              lambda x: datetime.strptime(x, "%m/%d/%Y"),
+              lambda x: datetime.strptime(x, "%A, %B %d, %Y - %H:%M")):
         try:
             d = f(s)
             return d if d.tzinfo else d.replace(tzinfo=timezone.utc)
@@ -103,11 +104,23 @@ def money(text):
     return f"{cur}{v/1e9:.2f}B".replace(".00B", "B") if v >= 1e9 else f"{cur}{v/1e6:.1f}M".replace(".0M", "M")
 
 
+AGENCY_FIRST = re.compile(r"^(?:the\s+)?(?:SEC|FTC|FCA|CFPB|OSHA|NLRB|EEOC|Justice Department|Department of Justice|"
+    r"U\.?S\.? Department of Labor|Department of Labor|Labor Department|Competition Bureau|Federal Trade Commission|"
+    r"Commission|Regulator|Attorney General)\b.{0,40}?\b(?:charges|sues|fines|warns|penalizes|penalises|orders|"
+    r"bans|censures|takes action against|obtains .{0,40}? against|secures .{0,60}? from|reaches .{0,40}? with|"
+    r"settles with|recovers .{0,40}? from|cites|files (?:suit|complaint) against)\s+(.{2,80}?)"
+    r"(?:\s+(?:with|for|over|to|about|in|after|on|that|regarding|concerning)\b|[,:;]|$)", re.I)
+DESCRIPTOR = re.compile(r"^(?:(?:registered\s+)?investment advis[eo]rs?|broker-dealers?|former|wall street|"
+    r"global|the|company|firm|bank|lender|retailer|employer|contractor|operator|staffing company)\s+", re.I)
+
+
 def who(title):
-    m = WHO.match(title or "")
+    m = WHO.match(title or "") or AGENCY_FIRST.match(title or "")
     if not m:
         return ""
     name = m.group(1).strip(" ,.:;\"'")
+    while DESCRIPTOR.match(name):
+        name = DESCRIPTOR.sub("", name, count=1)
     # Only organisations: never a private individual.
     words = name.split()
     if len(words) > 9 or re.match(r"(?i)(former|ex-|man|woman|two|three|four|\d)", name):
