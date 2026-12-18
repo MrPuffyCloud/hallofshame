@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:42+00:00",
+ "updated": "2026-12-18T21:03+00:00",
  "sources": [
   {
    "name": "FTC",
@@ -45,7 +45,7 @@
   {
    "name": "WARN CA",
    "ok": false,
-   "error": "Command '['warn-scraper', 'ca', '--data-dir', '/tmp/tmpvl7u2y4j']' returned non-zero exit status 1."
+   "error": "Command '['warn-scraper', 'ca', '--data-dir', '/tmp/tmp5ze52on6']' returned non-zero exit status 1."
   },
   {
    "name": "WARN WA",
@@ -60,7 +60,7 @@
   {
    "name": "WARN TX",
    "ok": false,
-   "error": "Command '['warn-scraper', 'tx', '--data-dir', '/tmp/tmpvl7u2y4j']' returned non-zero exit status 1."
+   "error": "Command '['warn-scraper', 'tx', '--data-dir', '/tmp/tmp5ze52on6']' returned non-zero exit status 1."
   },
   {
    "name": "WARN NJ",
