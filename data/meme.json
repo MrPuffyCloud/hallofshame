@@ -1,14 +1,14 @@
 {
- "credit": "James King Roofing LLC, Dec 2026",
- "src": "WARN notice · WA",
- "url": "https://github.com/biglocalnews/warn-scraper",
- "note": "",
+ "credit": "Tulsa Company, Dec 2026",
+ "src": "DOJ",
+ "url": "https://www.justice.gov/usao-ndok/pr/tulsa-company-agrees-pay-over-17-million-resolve-false-claims-act-allegations-relating",
+ "note": "Settlement, no admission of wrongdoing",
  "template": "memo",
- "l1": "The all-hands, slide 1",
- "p1": "“We're one big family.”",
- "l2": "The all-hands, slide 2",
- "p2": "“108 of you are now estranged.”",
- "alt": "James King Roofing LLC: we're one big family; 108 of you are now estranged",
- "key": "James King Roofing LLC|2026-12-18|Files WARN notice for 108 layoffs in WA",
- "date": "2026-12-19"
+ "l1": "The press statement",
+ "p1": "“We take compliance very seriously.”",
+ "l2": "The bill",
+ "p2": "“Seriously enough to pay $1.7M.”",
+ "alt": "Tulsa Company: we take compliance very seriously. $1.7M.",
+ "key": "Tulsa Company|2026-12-17|Tulsa Company Agrees to Pay Over $1.7 Million to Resolve False Claims Act Allegations Relating to Paycheck Protection Program Loan",
+ "date": "2026-12-20"
 }
