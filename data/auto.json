@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T00:21+00:00",
+ "updated": "2026-12-21T07:06+00:00",
  "sources": [
   {
    "name": "FTC",
@@ -9,7 +9,7 @@
   {
    "name": "DOJ",
    "ok": true,
-   "count": 0,
+   "count": 3,
    "seen": 50
   },
   {
@@ -45,7 +45,7 @@
   {
    "name": "WARN CA",
    "ok": false,
-   "error": "Command '['warn-scraper', 'ca', '--data-dir', '/tmp/tmpp2pcegwd']' returned non-zero exit status 1."
+   "error": "Command '['warn-scraper', 'ca', '--data-dir', '/tmp/tmpwtnsl_pf']' returned non-zero exit status 1."
   },
   {
    "name": "WARN WA",
@@ -60,7 +60,7 @@
   {
    "name": "WARN TX",
    "ok": false,
-   "error": "Command '['warn-scraper', 'tx', '--data-dir', '/tmp/tmpp2pcegwd']' returned non-zero exit status 1."
+   "error": "Command '['warn-scraper', 'tx', '--data-dir', '/tmp/tmpwtnsl_pf']' returned non-zero exit status 1."
   },
   {
    "name": "WARN NJ",
