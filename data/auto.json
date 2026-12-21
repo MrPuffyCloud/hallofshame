@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T07:06+00:00",
+ "updated": "2026-12-21T18:51+00:00",
  "sources": [
   {
    "name": "FTC",
@@ -9,13 +9,13 @@
   {
    "name": "DOJ",
    "ok": true,
-   "count": 3,
+   "count": 0,
    "seen": 50
   },
   {
    "name": "SEC",
    "ok": true,
-   "count": 4,
+   "count": 5,
    "seen": 25
   },
   {
@@ -45,7 +45,7 @@
   {
    "name": "WARN CA",
    "ok": false,
-   "error": "Command '['warn-scraper', 'ca', '--data-dir', '/tmp/tmpwtnsl_pf']' returned non-zero exit status 1."
+   "error": "Command '['warn-scraper', 'ca', '--data-dir', '/tmp/tmpgfbzqwl9']' returned non-zero exit status 1."
   },
   {
    "name": "WARN WA",
@@ -60,7 +60,7 @@
   {
    "name": "WARN TX",
    "ok": false,
-   "error": "Command '['warn-scraper', 'tx', '--data-dir', '/tmp/tmpwtnsl_pf']' returned non-zero exit status 1."
+   "error": "Command '['warn-scraper', 'tx', '--data-dir', '/tmp/tmpgfbzqwl9']' returned non-zero exit status 1."
   },
   {
    "name": "WARN NJ",
@@ -74,6 +74,18 @@
   }
  ],
  "items": [
+  {
+   "d": "2026-12-21",
+   "co": "Broad Street Capital Markets",
+   "cat": "enforcement",
+   "s": "release",
+   "r": "US",
+   "agency": "SEC",
+   "h": "SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme",
+   "a": "$68M",
+   "u": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million",
+   "auto": true
+  },
   {
    "d": "2026-12-18",
    "co": "James King Roofing LLC",
