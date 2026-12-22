@@ -1,17 +1,17 @@
 {
- "credit": "Gap Inc., Dec 2026",
- "src": "WARN notice · CA",
+ "credit": "Blue Star Growers, Inc., Dec 2026",
+ "src": "WARN notice · WA",
  "url": "https://github.com/biglocalnews/warn-scraper",
  "note": "",
  "template": "lock",
  "top1": "Nobody:",
- "top2": "Gap Inc. HR, first thing Monday:",
- "date_line": "Friday, December 11",
+ "top2": "Blue Star Growers, Inc. HR, first thing Monday:",
+ "date_line": "Monday, December 7",
  "time": "7:58",
- "sender": "Gap Inc. Leadership",
+ "sender": "Blue Star Growers, Inc. Leadership",
  "subject": "A quick, exciting update on your role",
- "body": "Great news: you're free! 124 of you, actually. Please leave your badge at the desk.",
- "alt": "Nobody: Gap Inc. HR first thing Monday: great news, you're free, 124 of you",
- "key": "Gap Inc.|2026-12-11|Files WARN notice for 124 layoffs in CA",
- "date": "2026-12-21"
+ "body": "Great news: you're free! 148 of you, actually. Please leave your badge at the desk.",
+ "alt": "Nobody: Blue Star Growers, Inc. HR first thing Monday: great news, you're free, 148 of you",
+ "key": "Blue Star Growers, Inc.|2026-12-07|Files WARN notice for 148 layoffs in WA",
+ "date": "2026-12-22"
 }
