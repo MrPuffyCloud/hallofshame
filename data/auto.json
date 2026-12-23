@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T07:03+00:00",
+ "updated": "2026-12-23T16:31+00:00",
  "sources": [
   {
    "name": "FTC",
@@ -44,8 +44,8 @@
   },
   {
    "name": "WARN CA",
-   "ok": false,
-   "error": "Command '['warn-scraper', 'ca', '--data-dir', '/tmp/tmpeubf3h8p']' returned non-zero exit status 1."
+   "ok": true,
+   "count": 33
   },
   {
    "name": "WARN WA",
@@ -60,7 +60,7 @@
   {
    "name": "WARN TX",
    "ok": false,
-   "error": "Command '['warn-scraper', 'tx', '--data-dir', '/tmp/tmpeubf3h8p']' returned non-zero exit status 1."
+   "error": "expected string or bytes-like object, got 'list'"
   },
   {
    "name": "WARN NJ",
@@ -187,19 +187,6 @@
   },
   {
    "d": "2026-12-07",
-   "co": "Blue Star Growers, Inc.",
-   "cat": "layoffs",
-   "s": "disclosed",
-   "r": "US",
-   "agency": "WARN notice · WA",
-   "h": "Files WARN notice for 148 layoffs in WA",
-   "a": "148 jobs",
-   "n": 148,
-   "u": "https://github.com/biglocalnews/warn-scraper",
-   "auto": true
-  },
-  {
-   "d": "2026-12-07",
    "co": "HV Randall Foods, LLC",
    "cat": "layoffs",
    "s": "disclosed",
@@ -221,6 +208,19 @@
    "h": "Files WARN notice for 135 layoffs in CA",
    "a": "135 jobs",
    "n": 135,
+   "u": "https://github.com/biglocalnews/warn-scraper",
+   "auto": true
+  },
+  {
+   "d": "2026-12-07",
+   "co": "Blue Star Growers, Inc.",
+   "cat": "layoffs",
+   "s": "disclosed",
+   "r": "US",
+   "agency": "WARN notice · WA",
+   "h": "Files WARN notice for 148 layoffs in WA",
+   "a": "148 jobs",
+   "n": 148,
    "u": "https://github.com/biglocalnews/warn-scraper",
    "auto": true
   },
@@ -289,19 +289,6 @@
   },
   {
    "d": "2026-12-02",
-   "co": "Milgard Windows and Doors",
-   "cat": "layoffs",
-   "s": "disclosed",
-   "r": "US",
-   "agency": "WARN notice · WA",
-   "h": "Files WARN notice for 131 layoffs in WA",
-   "a": "131 jobs",
-   "n": 131,
-   "u": "https://github.com/biglocalnews/warn-scraper",
-   "auto": true
-  },
-  {
-   "d": "2026-12-02",
    "co": "Chapala Berry Farms, Inc.",
    "cat": "layoffs",
    "s": "disclosed",
@@ -323,6 +310,19 @@
    "h": "Files WARN notice for 110 layoffs in CA",
    "a": "110 jobs",
    "n": 110,
+   "u": "https://github.com/biglocalnews/warn-scraper",
+   "auto": true
+  },
+  {
+   "d": "2026-12-02",
+   "co": "Milgard Windows and Doors",
+   "cat": "layoffs",
+   "s": "disclosed",
+   "r": "US",
+   "agency": "WARN notice · WA",
+   "h": "Files WARN notice for 131 layoffs in WA",
+   "a": "131 jobs",
+   "n": 131,
    "u": "https://github.com/biglocalnews/warn-scraper",
    "auto": true
   },
@@ -613,19 +613,6 @@
   },
   {
    "d": "2026-10-30",
-   "co": "Alaska Airlines",
-   "cat": "layoffs",
-   "s": "disclosed",
-   "r": "US",
-   "agency": "WARN notice · WA",
-   "h": "Files WARN notice for 121 layoffs in WA",
-   "a": "121 jobs",
-   "n": 121,
-   "u": "https://github.com/biglocalnews/warn-scraper",
-   "auto": true
-  },
-  {
-   "d": "2026-10-30",
    "co": "iLEAD Lancaster",
    "cat": "layoffs",
    "s": "disclosed",
@@ -651,15 +638,15 @@
    "auto": true
   },
   {
-   "d": "2026-10-29",
-   "co": "Comcast",
+   "d": "2026-10-30",
+   "co": "Alaska Airlines",
    "cat": "layoffs",
    "s": "disclosed",
    "r": "US",
    "agency": "WARN notice · WA",
-   "h": "Files WARN notice for 159 layoffs in WA",
-   "a": "159 jobs",
-   "n": 159,
+   "h": "Files WARN notice for 121 layoffs in WA",
+   "a": "121 jobs",
+   "n": 121,
    "u": "https://github.com/biglocalnews/warn-scraper",
    "auto": true
   },
@@ -677,28 +664,15 @@
    "auto": true
   },
   {
-   "d": "2026-10-28",
-   "co": "NIC Global Manufacturing Solutions",
+   "d": "2026-10-29",
+   "co": "Comcast",
    "cat": "layoffs",
    "s": "disclosed",
    "r": "US",
    "agency": "WARN notice · WA",
-   "h": "Files WARN notice for 103 layoffs in WA",
-   "a": "103 jobs",
-   "n": 103,
-   "u": "https://github.com/biglocalnews/warn-scraper",
-   "auto": true
-  },
-  {
-   "d": "2026-10-28",
-   "co": "Double M Orchards",
-   "cat": "layoffs",
-   "s": "disclosed",
-   "r": "US",
-   "agency": "WARN notice · WA",
-   "h": "Files WARN notice for 220 layoffs in WA",
-   "a": "220 jobs",
-   "n": 220,
+   "h": "Files WARN notice for 159 layoffs in WA",
+   "a": "159 jobs",
+   "n": 159,
    "u": "https://github.com/biglocalnews/warn-scraper",
    "auto": true
   },
@@ -738,6 +712,32 @@
    "h": "Files WARN notice for 751 layoffs in CA",
    "a": "751 jobs",
    "n": 751,
+   "u": "https://github.com/biglocalnews/warn-scraper",
+   "auto": true
+  },
+  {
+   "d": "2026-10-28",
+   "co": "NIC Global Manufacturing Solutions",
+   "cat": "layoffs",
+   "s": "disclosed",
+   "r": "US",
+   "agency": "WARN notice · WA",
+   "h": "Files WARN notice for 103 layoffs in WA",
+   "a": "103 jobs",
+   "n": 103,
+   "u": "https://github.com/biglocalnews/warn-scraper",
+   "auto": true
+  },
+  {
+   "d": "2026-10-28",
+   "co": "Double M Orchards",
+   "cat": "layoffs",
+   "s": "disclosed",
+   "r": "US",
+   "agency": "WARN notice · WA",
+   "h": "Files WARN notice for 220 layoffs in WA",
+   "a": "220 jobs",
+   "n": 220,
    "u": "https://github.com/biglocalnews/warn-scraper",
    "auto": true
   },
