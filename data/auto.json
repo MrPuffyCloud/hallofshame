@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T21:54+00:00",
+ "updated": "2026-12-24T03:08+00:00",
  "sources": [
   {
    "name": "FTC",
@@ -9,7 +9,7 @@
   {
    "name": "DOJ",
    "ok": true,
-   "count": 0,
+   "count": 1,
    "seen": 50
   },
   {
@@ -45,7 +45,7 @@
   {
    "name": "WARN CA",
    "ok": false,
-   "error": "Command '['warn-scraper', 'ca', '--data-dir', '/tmp/tmp_o8g6pos']' returned non-zero exit status 1."
+   "error": "Command '['warn-scraper', 'ca', '--data-dir', '/tmp/tmpl5fdbzll']' returned non-zero exit status 1."
   },
   {
    "name": "WARN WA",
@@ -60,7 +60,7 @@
   {
    "name": "WARN TX",
    "ok": false,
-   "error": "Command '['warn-scraper', 'tx', '--data-dir', '/tmp/tmp_o8g6pos']' returned non-zero exit status 1."
+   "error": "Command '['warn-scraper', 'tx', '--data-dir', '/tmp/tmpl5fdbzll']' returned non-zero exit status 1."
   },
   {
    "name": "WARN NJ",
@@ -74,6 +74,18 @@
   }
  ],
  "items": [
+  {
+   "d": "2026-12-22",
+   "co": "Founder",
+   "cat": "enforcement",
+   "s": "release",
+   "r": "US",
+   "agency": "DOJ",
+   "h": "Founder and CEO of Philadelphia Non-Profit Pleads Guilty to Defrauding the Organization of More Than $1 Million",
+   "a": "$1M",
+   "u": "https://www.justice.gov/usao-edpa/pr/founder-and-ceo-philadelphia-non-profit-pleads-guilty-defrauding-organization-more-1",
+   "auto": true
+  },
   {
    "d": "2026-12-21",
    "co": "Broad Street Capital Markets",
