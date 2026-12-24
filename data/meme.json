@@ -1,17 +1,17 @@
 {
- "credit": "HV Randall Foods, LLC, Dec 2026",
+ "credit": "Jobbers Meat Packing Co., (Randall Foods) LLC, Dec 2026",
  "src": "WARN notice · CA",
  "url": "https://github.com/biglocalnews/warn-scraper",
  "note": "",
  "template": "lock",
  "top1": "Nobody:",
- "top2": "HV Randall Foods, LLC HR, first thing Monday:",
+ "top2": "Jobbers Meat Packing Co., (Randall Foods) LLC HR, first thing Monday:",
  "date_line": "Monday, December 7",
  "time": "7:58",
- "sender": "HV Randall Foods, LLC Leadership",
+ "sender": "Jobbers Meat Packing Co., (Randall Foods) LLC Leadership",
  "subject": "A quick, exciting update on your role",
- "body": "Great news: you're free! 166 of you, actually. Please leave your badge at the desk.",
- "alt": "Nobody: HV Randall Foods, LLC HR first thing Monday: great news, you're free, 166 of you",
- "key": "HV Randall Foods, LLC|2026-12-07|Files WARN notice for 166 layoffs in CA",
- "date": "2026-12-23"
+ "body": "Great news: you're free! 135 of you, actually. Please leave your badge at the desk.",
+ "alt": "Nobody: Jobbers Meat Packing Co., (Randall Foods) LLC HR first thing Monday: great news, you're free, 135 of you",
+ "key": "Jobbers Meat Packing Co., (Randall Foods) LLC|2026-12-07|Files WARN notice for 135 layoffs in CA",
+ "date": "2026-12-24"
 }
