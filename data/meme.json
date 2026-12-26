@@ -1,14 +1,14 @@
 {
- "credit": "Nasdaq, Dec 2026",
- "src": "SEC",
- "url": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
- "note": "Settlement, no admission of wrongdoing",
+ "credit": "HV Randall Foods, LLC, Dec 2026",
+ "src": "WARN notice · CA",
+ "url": "https://github.com/biglocalnews/warn-scraper",
+ "note": "",
  "template": "memo",
- "l1": "The press statement",
- "p1": "“We take compliance very seriously.”",
- "l2": "The bill",
- "p2": "“Seriously enough to pay $8M.”",
- "alt": "Nasdaq: we take compliance very seriously. $8M.",
- "key": "Nasdaq|2026-12-04|SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications",
- "date": "2026-12-25"
+ "l1": "The all-hands, slide 1",
+ "p1": "“We're one big family.”",
+ "l2": "The all-hands, slide 2",
+ "p2": "“151 of you are now estranged.”",
+ "alt": "HV Randall Foods, LLC: we're one big family; 151 of you are now estranged",
+ "key": "HV Randall Foods, LLC|2026-12-04|Files WARN notice for 151 layoffs in CA",
+ "date": "2026-12-26"
 }
