@@ -1,17 +1,14 @@
 {
- "credit": "Wisk Aero LLC, Dec 2026",
+ "credit": "Broadcom Inc., Dec 2026",
  "src": "WARN notice · CA",
  "url": "https://github.com/biglocalnews/warn-scraper",
  "note": "",
- "template": "lock",
- "top1": "Nobody:",
- "top2": "Wisk Aero LLC HR, first thing Monday:",
- "date_line": "Friday, December 4",
- "time": "7:58",
- "sender": "Wisk Aero LLC Leadership",
- "subject": "A quick, exciting update on your role",
- "body": "Great news: you're free! 306 of you, actually. Please leave your badge at the desk.",
- "alt": "Nobody: Wisk Aero LLC HR first thing Monday: great news, you're free, 306 of you",
- "key": "Wisk Aero LLC|2026-12-04|Files WARN notice for 306 layoffs in CA",
- "date": "2026-12-27"
+ "template": "memo",
+ "l1": "The all-hands, slide 1",
+ "p1": "“We're one big family.”",
+ "l2": "The all-hands, slide 2",
+ "p2": "“122 of you are now estranged.”",
+ "alt": "Broadcom Inc.: we're one big family; 122 of you are now estranged",
+ "key": "Broadcom Inc.|2026-12-03|Files WARN notice for 122 layoffs in CA",
+ "date": "2026-12-28"
 }
