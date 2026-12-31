@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T20:11+00:00",
+ "updated": "2026-12-31T01:38+00:00",
  "sources": [
   {
    "name": "FTC",
@@ -45,7 +45,7 @@
   {
    "name": "WARN CA",
    "ok": false,
-   "error": "Command '['warn-scraper', 'ca', '--data-dir', '/tmp/tmpedz93ktm']' returned non-zero exit status 1."
+   "error": "Command '['warn-scraper', 'ca', '--data-dir', '/tmp/tmpxu208phg']' returned non-zero exit status 1."
   },
   {
    "name": "WARN WA",
@@ -55,12 +55,12 @@
   {
    "name": "WARN NY",
    "ok": true,
-   "count": 2
+   "count": 4
   },
   {
    "name": "WARN TX",
    "ok": false,
-   "error": "Command '['warn-scraper', 'tx', '--data-dir', '/tmp/tmpedz93ktm']' returned non-zero exit status 1."
+   "error": "Command '['warn-scraper', 'tx', '--data-dir', '/tmp/tmpxu208phg']' returned non-zero exit status 1."
   },
   {
    "name": "WARN NJ",
@@ -413,6 +413,19 @@
    "h": "Files WARN notice for 101 layoffs in CA",
    "a": "101 jobs",
    "n": 101,
+   "u": "https://github.com/biglocalnews/warn-scraper",
+   "auto": true
+  },
+  {
+   "d": "2026-11-30",
+   "co": "Empire Merchants North LLC",
+   "cat": "layoffs",
+   "s": "disclosed",
+   "r": "US",
+   "agency": "WARN notice · NY",
+   "h": "Files WARN notice for 246 layoffs in NY",
+   "a": "246 jobs",
+   "n": 246,
    "u": "https://github.com/biglocalnews/warn-scraper",
    "auto": true
   },
